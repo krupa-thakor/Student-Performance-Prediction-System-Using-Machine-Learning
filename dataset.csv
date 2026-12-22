@@ -1,0 +1,1201 @@
+Student_ID,Age,Gender,Study_Hours_Per_Week,Attendance_Rate,Previous_Score,Sleep_Hours_Per_Night,Assignment_Completion_Rate,Tutoring_Sessions_Per_Month,Screen_Time_Hours_Per_Day,Parental_Education,Internet_Access,Extracurricular_Activities,School_Type,Final_Score,Performance_Tier,Pass_Status
+STU1001,18,Female,17.5,77.6,67.9,7.4,79.6,5,4.5,Bachelor's,Yes,No,Public,75.8,Good,Pass
+STU1002,16,Female,15.7,76.3,37.2,5.4,60.7,2,6.7,High School,No,Yes,Private,48.5,At Risk,Fail
+STU1003,15,Male,23.8,86.6,45.4,6.2,81.8,4,2.5,High School,Yes,No,Private,73.0,Good,Pass
+STU1004,18,Male,21.1,87.5,61.3,6.4,95.3,2,4.0,Bachelor's,Yes,Yes,Public,66.6,Average,Pass
+STU1005,19,Female,1.0,55.0,45.3,6.5,58.7,0,5.0,Some College,Yes,Yes,Public,35.5,At Risk,Fail
+STU1006,16,Male,4.7,69.8,51.7,9.1,71.7,2,3.9,Master's,Yes,No,Private,67.2,Average,Pass
+STU1007,15,Female,23.9,90.1,73.4,6.1,82.3,3,7.1,Bachelor's,Yes,No,Public,75.9,Good,Pass
+STU1008,16,Male,5.6,78.5,57.5,5.9,76.7,0,3.0,Some College,Yes,No,Public,56.2,Average,Pass
+STU1009,20,Female,8.4,74.2,55.3,5.8,62.3,10,2.4,Bachelor's,Yes,No,Public,62.1,Average,Pass
+STU1010,21,Male,14.1,63.8,53.1,7.7,63.8,2,5.3,PhD,Yes,Yes,Public,60.1,Average,Pass
+STU1011,16,Female,16.5,82.0,75.6,7.2,83.4,4,3.8,Some College,No,No,Public,63.6,Average,Pass
+STU1012,17,Male,12.4,90.7,76.4,6.2,94.9,3,4.5,Bachelor's,Yes,Yes,Public,71.9,Good,Pass
+STU1013,17,Female,21.7,84.3,59.2,6.7,74.4,4,7.0,Master's,Yes,Yes,Private,69.5,Average,Pass
+STU1014,17,Male,22.1,84.2,86.4,6.4,89.7,5,2.1,Some College,Yes,Yes,Public,81.3,Good,Pass
+STU1015,16,Female,14.6,67.3,65.0,7.5,80.4,4,2.9,Master's,Yes,Yes,Public,69.1,Average,Pass
+STU1016,15,Male,4.0,77.1,48.7,10.0,77.2,5,7.3,High School,Yes,No,Private,58.4,Average,Pass
+STU1017,19,Male,25.7,77.0,64.7,7.8,78.6,0,5.2,Bachelor's,Yes,No,Public,68.5,Average,Pass
+STU1018,17,Male,8.9,78.4,66.1,6.8,74.1,4,6.2,Master's,Yes,Yes,Public,66.2,Average,Pass
+STU1019,17,Male,25.3,82.4,74.0,6.5,72.4,0,2.6,Bachelor's,No,No,Public,71.5,Good,Pass
+STU1020,17,Other,18.0,72.7,58.9,5.5,63.0,2,5.9,Bachelor's,Yes,Yes,Public,60.4,Average,Pass
+STU1021,22,Female,10.5,80.7,72.9,7.9,58.2,1,5.5,Bachelor's,Yes,Yes,Public,63.4,Average,Pass
+STU1022,19,Female,8.0,94.1,79.2,7.7,79.1,2,5.1,High School,Yes,No,Private,75.7,Good,Pass
+STU1023,18,Female,27.3,97.4,80.8,6.8,96.0,7,2.3,High School,No,Yes,Private,88.0,Excellent,Pass
+STU1024,16,Female,20.2,80.8,76.1,8.5,82.3,3,4.5,Some College,Yes,Yes,Public,70.6,Good,Pass
+STU1025,21,Male,2.8,80.2,71.3,7.0,67.9,2,7.0,Bachelor's,No,No,Public,53.7,Average,Pass
+STU1026,22,Other,14.8,64.0,56.5,7.9,66.5,3,2.9,Some College,No,Yes,Private,60.4,Average,Pass
+STU1027,15,Other,16.2,76.5,71.8,7.5,80.1,2,2.6,Some College,Yes,Yes,Public,72.2,Good,Pass
+STU1028,22,Male,10.9,64.0,57.7,7.0,88.1,1,3.0,Master's,Yes,No,Private,67.0,Average,Pass
+STU1029,20,Male,17.4,98.3,68.4,6.1,96.5,0,3.2,Some College,Yes,Yes,Public,76.1,Good,Pass
+STU1030,15,Male,9.8,96.9,64.6,7.0,89.7,2,3.8,Some College,Yes,No,Private,72.6,Good,Pass
+STU1031,21,Male,22.9,100.0,84.7,8.5,100.0,4,3.7,Some College,Yes,No,Private,88.9,Excellent,Pass
+STU1032,15,Female,8.1,78.6,54.6,6.4,82.9,2,5.2,High School,Yes,Yes,Public,57.9,Average,Pass
+STU1033,15,Male,8.9,64.2,57.9,7.5,67.4,2,4.7,Bachelor's,Yes,Yes,Public,50.7,Average,Pass
+STU1034,15,Male,9.4,72.3,62.5,5.7,65.2,4,5.3,Some College,Yes,Yes,Private,62.1,Average,Pass
+STU1035,18,Female,12.3,100.0,71.3,8.1,85.0,2,4.6,High School,No,No,Public,69.5,Average,Pass
+STU1036,19,Female,27.4,91.6,60.1,7.7,81.7,5,0.7,PhD,Yes,Yes,Public,77.1,Good,Pass
+STU1037,18,Other,15.8,75.5,57.7,5.7,73.7,1,5.9,Master's,Yes,No,Public,59.7,Average,Pass
+STU1038,15,Other,18.2,59.8,42.7,6.7,57.2,1,3.8,Bachelor's,No,Yes,Public,53.6,Average,Pass
+STU1039,16,Male,8.9,85.0,59.7,8.0,78.0,2,4.3,Master's,Yes,No,Private,71.0,Good,Pass
+STU1040,21,Male,14.7,86.0,77.6,5.8,87.8,2,4.1,Master's,Yes,Yes,Public,75.8,Good,Pass
+STU1041,22,Female,26.3,73.3,76.2,6.0,93.0,5,3.4,Some College,Yes,Yes,Public,79.4,Good,Pass
+STU1042,21,Female,14.0,78.2,64.2,7.1,69.2,6,4.4,Bachelor's,No,Yes,Private,71.0,Good,Pass
+STU1043,15,Male,9.7,65.1,61.4,9.4,82.4,4,5.0,Bachelor's,Yes,No,Public,59.5,Average,Pass
+STU1044,21,Male,18.7,81.9,64.0,6.4,67.5,4,3.6,Some College,Yes,No,Public,69.1,Average,Pass
+STU1045,20,Male,8.7,83.7,56.4,7.7,69.5,4,6.3,High School,Yes,Yes,Public,57.1,Average,Pass
+STU1046,19,Male,18.6,78.8,75.3,7.4,73.9,1,5.0,High School,Yes,Yes,Private,76.0,Good,Pass
+STU1047,16,Female,21.3,94.6,82.9,6.6,97.1,6,3.9,Bachelor's,Yes,Yes,Public,79.9,Good,Pass
+STU1048,22,Male,21.3,83.5,77.4,7.3,81.2,3,5.0,Master's,Yes,Yes,Private,83.0,Good,Pass
+STU1049,18,Female,21.8,95.3,67.3,6.7,83.9,3,2.6,Bachelor's,No,No,Public,73.4,Good,Pass
+STU1050,15,Female,20.6,78.7,77.9,6.7,71.2,4,7.3,Some College,Yes,No,Public,73.5,Good,Pass
+STU1051,16,Female,15.0,100.0,64.3,5.2,72.7,2,2.4,High School,No,No,Private,59.2,Average,Pass
+STU1052,18,Female,13.1,81.9,78.8,7.2,91.3,2,3.8,Some College,Yes,Yes,Private,77.1,Good,Pass
+STU1053,15,Male,16.6,61.4,45.8,7.8,66.3,2,5.1,Bachelor's,No,Yes,Public,53.9,Average,Pass
+STU1054,17,Female,5.0,70.1,60.5,7.1,82.3,2,4.0,Master's,Yes,No,Public,62.3,Average,Pass
+STU1055,18,Female,4.7,75.3,38.1,8.3,74.7,3,4.0,Master's,Yes,Yes,Public,50.0,Average,Pass
+STU1056,22,Male,13.4,61.8,56.4,7.6,48.0,5,3.7,Master's,Yes,No,Public,62.9,Average,Pass
+STU1057,15,Male,20.4,81.0,64.0,7.0,65.2,4,6.2,Master's,Yes,Yes,Private,63.7,Average,Pass
+STU1058,19,Female,22.7,78.5,77.8,6.7,93.5,4,1.1,PhD,Yes,Yes,Private,82.5,Good,Pass
+STU1059,22,Female,14.3,74.9,73.6,6.4,65.3,2,6.4,Some College,Yes,No,Public,57.0,Average,Pass
+STU1060,21,Female,9.5,78.4,65.1,5.6,81.1,3,4.3,High School,Yes,Yes,Public,64.1,Average,Pass
+STU1061,22,Male,2.9,63.6,43.0,6.5,50.4,0,5.2,High School,Yes,No,Public,41.0,At Risk,Fail
+STU1062,16,Female,3.3,83.0,53.9,7.2,81.5,4,5.3,Some College,Yes,Yes,Public,59.8,Average,Pass
+STU1063,21,Female,18.6,100.0,62.4,9.1,85.3,4,3.8,Some College,Yes,Yes,Private,81.1,Good,Pass
+STU1064,22,Female,9.6,77.4,82.0,7.8,85.4,1,2.1,High School,Yes,Yes,Public,71.8,Good,Pass
+STU1065,17,Male,11.6,85.8,87.5,6.2,79.5,3,2.0,PhD,Yes,Yes,Public,81.8,Good,Pass
+STU1066,18,Female,20.6,82.0,67.7,5.6,85.6,2,4.4,High School,Yes,Yes,Public,67.7,Average,Pass
+STU1067,19,Male,17.3,71.1,55.5,6.8,62.0,1,5.4,PhD,No,Yes,Private,59.5,Average,Pass
+STU1068,18,Female,10.8,71.4,50.2,7.9,70.1,3,5.0,Bachelor's,Yes,No,Public,63.0,Average,Pass
+STU1069,17,Male,21.2,94.9,87.4,7.0,68.3,0,2.9,Bachelor's,Yes,No,Public,87.7,Excellent,Pass
+STU1070,22,Female,15.6,75.5,74.6,7.7,62.5,0,4.1,Bachelor's,Yes,Yes,Public,67.3,Average,Pass
+STU1071,22,Female,6.3,88.2,51.6,6.6,64.4,2,4.9,Some College,Yes,Yes,Public,59.1,Average,Pass
+STU1072,18,Female,2.9,74.7,40.8,7.7,83.5,2,2.7,Bachelor's,Yes,Yes,Public,55.9,Average,Pass
+STU1073,21,Male,11.9,65.1,43.9,5.1,52.4,2,5.1,High School,No,No,Public,40.3,At Risk,Fail
+STU1074,18,Male,19.5,82.3,72.8,9.0,72.4,1,4.5,PhD,Yes,No,Public,72.9,Good,Pass
+STU1075,21,Female,19.0,75.8,72.7,5.8,79.0,2,4.2,Some College,Yes,Yes,Public,67.4,Average,Pass
+STU1076,19,Female,19.1,93.3,53.6,8.2,98.7,3,6.1,Some College,Yes,Yes,Private,57.7,Average,Pass
+STU1077,18,Male,6.2,64.3,58.5,6.7,71.7,2,3.1,Bachelor's,Yes,Yes,Public,64.7,Average,Pass
+STU1078,16,Male,18.1,71.6,83.0,7.0,82.0,7,3.1,Bachelor's,Yes,Yes,Public,78.4,Good,Pass
+STU1079,20,Female,17.2,81.6,70.5,6.9,80.2,5,3.8,Some College,Yes,Yes,Public,73.0,Good,Pass
+STU1080,17,Female,10.1,83.8,76.9,7.3,70.9,3,4.8,Bachelor's,Yes,No,Private,70.5,Good,Pass
+STU1081,16,Male,15.0,94.7,77.0,7.7,84.2,3,1.0,High School,No,Yes,Private,73.0,Good,Pass
+STU1082,16,Male,7.2,86.4,48.7,8.2,67.1,1,5.7,Bachelor's,Yes,Yes,Private,58.8,Average,Pass
+STU1083,22,Male,16.4,82.2,59.4,8.6,79.4,3,4.9,Some College,No,Yes,Public,63.2,Average,Pass
+STU1084,15,Male,5.2,77.1,60.8,7.4,60.8,4,1.5,Some College,Yes,No,Public,57.6,Average,Pass
+STU1085,21,Male,3.0,77.2,44.4,8.8,72.2,0,5.1,High School,Yes,Yes,Public,48.2,At Risk,Fail
+STU1086,21,Female,15.0,76.0,61.9,7.3,80.8,4,2.6,Some College,Yes,Yes,Public,70.0,Good,Pass
+STU1087,15,Female,19.3,62.3,75.4,8.2,67.8,4,4.0,Some College,Yes,Yes,Public,74.7,Good,Pass
+STU1088,19,Female,19.1,84.6,56.8,7.6,65.4,1,2.2,Some College,Yes,No,Public,61.0,Average,Pass
+STU1089,19,Female,8.6,77.0,81.3,6.6,73.3,2,4.4,High School,Yes,Yes,Public,64.4,Average,Pass
+STU1090,17,Female,22.8,84.3,66.5,7.4,90.6,1,6.4,High School,Yes,No,Public,72.0,Good,Pass
+STU1091,20,Female,23.9,87.6,72.7,7.8,82.6,4,4.0,Bachelor's,Yes,Yes,Public,77.2,Good,Pass
+STU1092,18,Male,7.9,82.1,70.3,7.0,78.4,4,1.2,High School,Yes,Yes,Public,65.5,Average,Pass
+STU1093,18,Female,1.0,84.9,55.9,7.5,67.3,1,5.0,Bachelor's,No,No,Private,48.2,At Risk,Fail
+STU1094,18,Female,13.2,87.0,70.6,8.1,77.1,2,4.0,PhD,No,No,Public,68.5,Average,Pass
+STU1095,21,Male,10.6,68.2,30.0,6.7,49.2,0,4.1,Some College,Yes,Yes,Private,45.8,At Risk,Fail
+STU1096,20,Male,14.1,65.2,55.0,4.0,61.9,0,6.0,Master's,No,No,Public,38.6,At Risk,Fail
+STU1097,18,Male,2.9,70.6,30.0,8.8,66.0,0,6.7,High School,Yes,Yes,Private,36.0,At Risk,Fail
+STU1098,22,Male,17.2,67.8,53.4,6.6,68.1,1,4.1,High School,Yes,Yes,Private,63.2,Average,Pass
+STU1099,21,Male,5.4,82.8,78.3,6.2,74.1,3,1.5,Bachelor's,No,No,Public,69.5,Average,Pass
+STU1100,22,Female,7.5,94.2,62.4,5.6,68.7,2,2.1,Bachelor's,Yes,No,Private,56.2,Average,Pass
+STU1101,20,Female,10.0,79.2,49.7,6.6,77.3,2,3.6,Master's,Yes,Yes,Public,55.5,Average,Pass
+STU1102,18,Male,26.3,95.6,68.5,6.7,89.7,4,2.8,High School,Yes,No,Public,82.1,Good,Pass
+STU1103,21,Female,18.4,72.3,55.7,6.2,70.1,2,3.8,Master's,Yes,Yes,Private,71.6,Good,Pass
+STU1104,17,Female,22.4,95.4,75.5,6.5,100.0,4,2.5,Some College,Yes,Yes,Public,75.0,Good,Pass
+STU1105,17,Female,2.7,79.1,36.9,7.5,61.1,1,5.9,Some College,Yes,No,Public,46.7,At Risk,Fail
+STU1106,18,Female,17.1,85.4,63.7,9.4,84.0,2,5.1,High School,Yes,No,Public,71.3,Good,Pass
+STU1107,22,Female,11.5,74.6,59.0,7.9,58.6,6,5.3,PhD,Yes,No,Public,60.7,Average,Pass
+STU1108,19,Female,4.2,86.4,59.8,8.3,79.8,2,5.7,High School,Yes,No,Public,63.4,Average,Pass
+STU1109,18,Male,8.4,98.3,79.8,6.8,93.0,1,2.5,Master's,Yes,No,Public,76.3,Good,Pass
+STU1110,18,Male,10.0,68.6,50.0,6.9,55.4,2,4.2,Bachelor's,No,Yes,Public,53.1,Average,Pass
+STU1111,17,Female,15.4,83.8,65.4,7.7,72.3,3,3.1,Bachelor's,Yes,No,Public,67.8,Average,Pass
+STU1112,20,Male,9.1,90.2,50.1,6.4,66.0,0,3.1,Bachelor's,No,No,Public,58.0,Average,Pass
+STU1113,17,Female,9.9,68.7,61.0,6.5,64.8,3,1.8,Master's,Yes,No,Public,65.6,Average,Pass
+STU1114,19,Male,8.2,63.0,41.8,7.8,64.7,0,4.7,High School,Yes,Yes,Private,56.6,Average,Pass
+STU1115,17,Male,14.0,81.2,61.3,8.4,69.6,4,5.7,High School,Yes,Yes,Public,69.5,Average,Pass
+STU1116,17,Female,3.8,62.6,65.0,7.1,69.6,2,5.8,Bachelor's,Yes,Yes,Public,56.3,Average,Pass
+STU1117,22,Male,24.3,89.6,81.9,5.8,69.6,2,4.8,Some College,Yes,Yes,Private,87.7,Excellent,Pass
+STU1118,17,Other,18.9,73.5,65.9,6.8,74.1,5,4.4,High School,Yes,Yes,Private,75.5,Good,Pass
+STU1119,15,Male,20.7,90.8,88.1,5.8,84.6,4,4.9,High School,No,No,Public,75.3,Good,Pass
+STU1120,18,Other,11.3,77.3,49.8,7.1,73.6,0,2.9,Some College,Yes,No,Public,54.6,Average,Pass
+STU1121,19,Male,10.4,72.6,57.6,7.2,62.5,0,3.7,High School,No,Yes,Private,49.9,At Risk,Fail
+STU1122,15,Female,9.5,79.8,67.3,6.8,69.5,0,5.7,High School,Yes,Yes,Private,56.3,Average,Pass
+STU1123,17,Male,16.7,82.3,80.0,7.4,74.3,4,4.0,Master's,Yes,No,Public,73.4,Good,Pass
+STU1124,16,Male,14.7,92.1,75.1,7.9,84.2,5,2.0,Some College,Yes,Yes,Public,84.4,Good,Pass
+STU1125,19,Male,18.0,84.5,72.5,7.6,75.3,1,4.2,PhD,Yes,No,Public,75.6,Good,Pass
+STU1126,20,Female,10.2,77.8,79.8,5.8,87.8,1,3.2,PhD,Yes,Yes,Public,69.8,Average,Pass
+STU1127,22,Male,16.2,100.0,80.5,7.1,90.9,6,1.7,High School,Yes,Yes,Private,84.5,Good,Pass
+STU1128,18,Female,15.7,54.1,43.0,7.3,44.9,2,4.0,Bachelor's,No,Yes,Public,47.8,At Risk,Fail
+STU1129,21,Male,11.0,73.9,83.5,8.8,65.3,2,5.2,Bachelor's,Yes,No,Public,71.3,Good,Pass
+STU1130,16,Female,10.2,69.4,46.0,6.6,73.4,1,5.3,Bachelor's,Yes,Yes,Public,51.0,Average,Pass
+STU1131,21,Male,2.3,81.0,61.3,7.7,67.8,2,6.8,High School,Yes,No,Private,55.2,Average,Pass
+STU1132,19,Male,4.0,57.7,54.8,7.8,71.6,6,5.0,High School,Yes,Yes,Public,55.5,Average,Pass
+STU1133,21,Female,19.5,82.4,75.2,7.0,76.5,3,3.2,High School,Yes,Yes,Private,73.0,Good,Pass
+STU1134,21,Male,13.8,78.3,61.9,8.4,78.3,2,6.5,Bachelor's,Yes,No,Public,69.5,Average,Pass
+STU1135,19,Female,1.0,77.1,48.8,8.2,70.8,2,7.0,PhD,Yes,Yes,Public,49.2,At Risk,Fail
+STU1136,17,Male,9.7,75.0,53.1,8.5,70.2,2,5.3,Bachelor's,Yes,Yes,Public,55.0,Average,Pass
+STU1137,19,Male,17.4,74.2,58.7,7.7,68.3,1,1.7,Bachelor's,Yes,Yes,Public,70.3,Good,Pass
+STU1138,21,Female,24.5,84.2,95.2,10.0,78.1,2,2.3,PhD,Yes,No,Private,84.9,Good,Pass
+STU1139,22,Female,21.2,100.0,84.9,6.8,100.0,2,0.9,Bachelor's,Yes,Yes,Public,88.8,Excellent,Pass
+STU1140,22,Female,18.4,96.2,100.0,10.0,99.9,5,1.6,High School,Yes,Yes,Public,83.0,Good,Pass
+STU1141,16,Female,11.4,83.9,67.2,8.1,88.6,4,3.1,Master's,Yes,No,Public,76.3,Good,Pass
+STU1142,19,Male,3.6,72.5,52.2,8.4,63.3,2,7.4,Some College,Yes,No,Public,56.4,Average,Pass
+STU1143,15,Male,6.4,59.8,39.3,6.3,55.1,2,3.8,High School,No,No,Public,35.1,At Risk,Fail
+STU1144,20,Female,2.4,100.0,54.1,8.1,72.4,5,2.3,Bachelor's,Yes,No,Private,65.8,Average,Pass
+STU1145,22,Male,7.6,70.8,55.9,8.6,63.3,4,5.3,PhD,Yes,No,Public,55.6,Average,Pass
+STU1146,15,Female,18.7,81.1,57.8,5.8,66.7,6,5.3,Some College,Yes,Yes,Public,73.9,Good,Pass
+STU1147,20,Male,10.9,69.7,70.7,6.8,71.1,7,1.0,Bachelor's,Yes,Yes,Public,76.2,Good,Pass
+STU1148,22,Female,17.6,84.0,53.2,4.6,77.0,1,1.8,High School,Yes,No,Public,56.2,Average,Pass
+STU1149,21,Male,11.7,97.0,71.7,7.1,92.9,1,2.9,High School,No,No,Public,64.4,Average,Pass
+STU1150,18,Male,7.1,77.6,59.1,6.2,74.1,2,6.0,High School,No,No,Public,47.0,At Risk,Fail
+STU1151,15,Female,20.1,79.2,78.0,6.8,68.3,4,7.1,Bachelor's,Yes,No,Public,73.7,Good,Pass
+STU1152,22,Male,9.1,65.0,46.9,10.0,66.2,2,4.5,Master's,Yes,Yes,Private,48.0,At Risk,Fail
+STU1153,22,Other,5.8,57.6,53.8,8.7,50.0,0,5.5,High School,Yes,Yes,Private,43.0,At Risk,Fail
+STU1154,19,Female,6.1,85.2,70.1,5.3,81.5,4,3.4,Some College,Yes,No,Private,63.7,Average,Pass
+STU1155,22,Female,14.2,76.1,64.0,7.7,74.8,7,5.2,High School,Yes,Yes,Public,68.6,Average,Pass
+STU1156,15,Male,17.7,76.7,71.5,8.4,89.7,3,4.8,High School,Yes,No,Public,72.2,Good,Pass
+STU1157,19,Female,20.4,96.2,54.4,6.7,84.4,0,5.9,Bachelor's,Yes,No,Private,65.8,Average,Pass
+STU1158,15,Female,32.2,82.9,84.5,7.5,85.6,0,3.3,Bachelor's,Yes,Yes,Public,87.7,Excellent,Pass
+STU1159,22,Female,13.7,74.8,48.8,7.3,59.0,1,3.4,Bachelor's,Yes,No,Public,54.7,Average,Pass
+STU1160,20,Male,4.8,84.1,57.3,5.3,58.9,4,5.3,Some College,Yes,No,Public,53.0,Average,Pass
+STU1161,22,Female,1.0,71.7,57.0,5.7,74.6,2,7.1,Bachelor's,Yes,No,Private,48.3,At Risk,Fail
+STU1162,19,Female,2.1,73.5,62.0,7.2,69.8,7,4.3,High School,Yes,Yes,Public,61.0,Average,Pass
+STU1163,15,Male,32.5,89.3,92.8,7.6,85.0,4,0.5,High School,Yes,No,Public,93.5,Excellent,Pass
+STU1164,15,Male,4.8,60.9,48.5,6.1,68.6,1,4.4,PhD,Yes,Yes,Public,49.2,At Risk,Fail
+STU1165,17,Male,16.6,86.8,65.5,6.4,81.4,2,3.0,Bachelor's,Yes,Yes,Public,69.2,Average,Pass
+STU1166,20,Female,12.5,76.2,63.3,6.8,61.5,0,2.4,Master's,Yes,Yes,Public,58.7,Average,Pass
+STU1167,16,Male,26.0,91.4,69.8,8.3,78.7,1,3.7,Master's,Yes,No,Public,69.3,Average,Pass
+STU1168,21,Male,15.0,80.4,43.9,7.1,87.9,3,4.6,Bachelor's,Yes,No,Public,61.3,Average,Pass
+STU1169,16,Female,11.2,79.8,70.5,8.9,60.6,3,7.0,Master's,Yes,No,Private,64.4,Average,Pass
+STU1170,18,Male,14.1,66.0,55.7,6.3,67.7,6,2.3,Some College,Yes,No,Private,59.7,Average,Pass
+STU1171,16,Female,7.6,79.1,63.6,7.2,71.7,2,5.8,High School,No,Yes,Public,52.9,Average,Pass
+STU1172,18,Female,13.6,86.1,83.9,6.8,93.8,8,5.2,High School,Yes,No,Private,85.7,Excellent,Pass
+STU1173,18,Female,13.6,92.9,61.4,7.7,79.2,3,5.4,High School,No,Yes,Public,66.9,Average,Pass
+STU1174,15,Male,8.5,70.6,62.6,6.0,57.8,2,3.8,High School,Yes,No,Private,51.6,Average,Pass
+STU1175,19,Female,17.6,62.6,54.0,9.1,73.7,0,3.8,Some College,Yes,Yes,Public,57.7,Average,Pass
+STU1176,21,Female,17.0,82.1,82.9,5.2,68.6,3,4.2,Bachelor's,Yes,No,Public,70.7,Good,Pass
+STU1177,22,Female,27.7,91.8,72.5,9.4,95.1,6,2.9,Master's,Yes,Yes,Public,82.3,Good,Pass
+STU1178,17,Female,9.7,85.8,67.6,7.2,83.0,4,3.2,Bachelor's,Yes,No,Public,67.6,Average,Pass
+STU1179,22,Female,15.9,80.2,71.1,7.7,69.2,0,6.2,High School,Yes,No,Public,62.6,Average,Pass
+STU1180,22,Male,12.0,73.3,67.2,8.7,83.4,3,3.4,Bachelor's,Yes,Yes,Public,73.7,Good,Pass
+STU1181,22,Female,22.7,79.0,90.7,8.3,84.5,5,0.5,Some College,Yes,Yes,Public,90.3,Excellent,Pass
+STU1182,17,Female,18.4,85.0,64.2,6.3,84.9,3,3.7,High School,Yes,No,Public,65.7,Average,Pass
+STU1183,21,Male,12.1,88.6,81.3,7.7,60.9,5,5.3,Some College,Yes,No,Public,73.5,Good,Pass
+STU1184,19,Female,31.3,91.0,97.8,9.5,91.3,2,3.7,Some College,Yes,Yes,Private,89.9,Excellent,Pass
+STU1185,15,Male,23.1,91.2,73.2,6.2,79.6,1,4.3,Some College,Yes,Yes,Public,69.8,Average,Pass
+STU1186,17,Female,27.6,100.0,87.4,9.8,100.0,3,5.0,Master's,Yes,Yes,Private,86.8,Excellent,Pass
+STU1187,20,Female,18.6,84.7,79.2,7.6,79.0,1,2.4,Bachelor's,Yes,No,Public,72.5,Good,Pass
+STU1188,16,Female,16.1,64.1,41.9,6.4,72.3,4,4.7,Bachelor's,Yes,No,Public,60.2,Average,Pass
+STU1189,18,Female,1.0,70.9,39.2,5.8,66.7,0,7.7,High School,Yes,Yes,Public,41.3,At Risk,Fail
+STU1190,21,Female,29.2,100.0,95.3,7.2,94.3,3,0.5,Master's,Yes,No,Public,92.5,Excellent,Pass
+STU1191,16,Male,18.2,99.9,86.7,5.2,100.0,2,2.6,Bachelor's,Yes,No,Public,77.4,Good,Pass
+STU1192,18,Female,10.4,85.5,62.0,6.6,82.1,3,6.1,High School,Yes,No,Private,67.2,Average,Pass
+STU1193,16,Male,14.7,74.0,62.1,6.7,75.8,2,6.3,Bachelor's,Yes,Yes,Public,68.1,Average,Pass
+STU1194,19,Male,27.5,91.8,58.7,6.2,74.9,8,3.8,Bachelor's,Yes,Yes,Private,73.3,Good,Pass
+STU1195,16,Female,2.7,70.6,52.6,7.7,57.8,4,6.2,Some College,Yes,Yes,Public,50.0,Average,Pass
+STU1196,22,Male,6.9,73.0,49.5,6.7,77.9,3,3.5,High School,No,Yes,Public,52.7,Average,Pass
+STU1197,15,Female,17.8,95.8,81.5,6.5,76.0,2,5.6,Bachelor's,Yes,Yes,Public,73.1,Good,Pass
+STU1198,22,Female,11.1,58.9,71.3,6.6,76.1,4,2.8,High School,Yes,Yes,Private,68.8,Average,Pass
+STU1199,21,Female,18.1,81.2,71.4,7.5,82.3,1,2.6,High School,Yes,Yes,Public,70.4,Good,Pass
+STU1200,21,Male,29.6,79.0,68.0,7.2,69.7,2,4.9,High School,Yes,No,Public,68.3,Average,Pass
+STU1201,21,Male,17.8,72.9,55.3,6.4,63.6,2,3.2,PhD,Yes,Yes,Public,64.4,Average,Pass
+STU1202,16,Female,17.8,98.3,86.4,7.5,88.5,4,3.2,Some College,Yes,No,Public,78.0,Good,Pass
+STU1203,22,Male,8.2,76.0,72.9,7.1,92.5,2,4.7,Some College,Yes,Yes,Private,62.1,Average,Pass
+STU1204,19,Male,15.8,83.6,84.6,5.9,76.8,2,6.2,Some College,Yes,No,Private,74.7,Good,Pass
+STU1205,22,Female,1.0,78.4,64.6,6.4,52.1,2,6.7,Master's,Yes,Yes,Private,50.2,Average,Pass
+STU1206,22,Male,16.0,88.7,49.4,7.8,70.5,2,3.3,Bachelor's,Yes,No,Private,74.2,Good,Pass
+STU1207,19,Male,11.8,78.4,53.5,7.6,78.1,3,5.9,Master's,No,No,Private,67.5,Average,Pass
+STU1208,17,Male,5.4,73.7,46.2,6.6,62.9,2,4.1,Some College,No,Yes,Public,46.0,At Risk,Fail
+STU1209,15,Other,19.0,72.2,58.4,7.7,62.8,3,6.3,High School,Yes,No,Public,69.1,Average,Pass
+STU1210,15,Female,8.7,94.2,62.6,5.9,87.0,6,4.6,Bachelor's,Yes,Yes,Public,71.8,Good,Pass
+STU1211,18,Female,18.2,95.2,73.4,6.2,92.1,4,4.0,Some College,Yes,No,Public,73.3,Good,Pass
+STU1212,21,Male,10.2,63.7,61.8,6.5,55.1,2,2.8,Master's,Yes,Yes,Public,50.9,Average,Pass
+STU1213,19,Female,18.4,70.1,55.9,8.8,66.1,4,0.9,Master's,Yes,Yes,Public,70.2,Good,Pass
+STU1214,18,Female,17.6,81.4,51.0,7.2,81.4,2,2.5,Bachelor's,Yes,Yes,Private,69.6,Average,Pass
+STU1215,16,Other,14.4,77.8,52.8,6.7,73.6,2,7.0,PhD,No,No,Private,59.5,Average,Pass
+STU1216,19,Female,24.3,78.1,73.1,9.1,73.9,2,1.6,Bachelor's,No,Yes,Public,71.2,Good,Pass
+STU1217,20,Female,13.6,89.0,60.0,6.9,69.9,2,4.8,Some College,Yes,No,Private,60.9,Average,Pass
+STU1218,22,Male,25.4,90.2,79.6,9.9,82.3,3,2.1,Bachelor's,Yes,Yes,Public,78.3,Good,Pass
+STU1219,20,Female,17.5,83.9,62.8,6.5,66.8,2,4.0,High School,Yes,Yes,Public,68.1,Average,Pass
+STU1220,19,Female,17.6,78.6,51.2,5.8,55.0,3,4.8,Master's,Yes,Yes,Public,57.7,Average,Pass
+STU1221,22,Other,4.8,74.2,72.0,6.9,65.5,4,6.8,High School,Yes,No,Public,56.4,Average,Pass
+STU1222,18,Female,10.9,88.1,68.0,6.9,73.6,4,4.8,Some College,Yes,No,Public,61.3,Average,Pass
+STU1223,22,Female,18.9,78.5,77.9,6.2,74.7,6,4.6,Bachelor's,Yes,Yes,Public,75.6,Good,Pass
+STU1224,17,Female,1.0,68.3,52.8,9.9,77.7,2,7.1,High School,Yes,No,Public,37.9,At Risk,Fail
+STU1225,16,Male,16.8,77.5,66.7,7.5,75.2,0,3.2,High School,Yes,Yes,Public,71.2,Good,Pass
+STU1226,18,Female,20.3,92.0,63.0,7.7,79.8,2,5.5,Bachelor's,Yes,Yes,Private,70.7,Good,Pass
+STU1227,16,Male,24.3,100.0,92.4,7.1,100.0,4,3.2,High School,Yes,Yes,Public,89.0,Excellent,Pass
+STU1228,15,Female,21.7,100.0,92.5,6.8,95.5,2,3.8,Bachelor's,No,Yes,Public,92.7,Excellent,Pass
+STU1229,22,Female,4.4,88.0,53.1,8.1,73.6,3,4.7,Some College,Yes,Yes,Public,57.5,Average,Pass
+STU1230,21,Male,10.0,72.6,67.9,5.1,75.0,1,3.8,High School,Yes,No,Public,54.3,Average,Pass
+STU1231,16,Male,4.0,45.2,42.9,5.5,58.3,4,4.3,High School,Yes,Yes,Public,42.4,At Risk,Fail
+STU1232,21,Other,7.7,84.3,67.0,6.7,93.0,4,3.6,Bachelor's,Yes,No,Public,62.5,Average,Pass
+STU1233,15,Female,12.1,80.9,63.8,8.7,86.7,1,2.6,PhD,No,No,Public,71.2,Good,Pass
+STU1234,17,Male,19.0,84.3,86.8,6.9,80.3,5,3.6,High School,Yes,No,Public,83.0,Good,Pass
+STU1235,20,Male,8.8,70.1,58.9,7.4,71.3,2,4.5,PhD,No,No,Private,61.5,Average,Pass
+STU1236,17,Female,19.6,72.1,73.6,7.0,63.6,3,5.4,Bachelor's,Yes,No,Public,55.9,Average,Pass
+STU1237,20,Female,1.0,73.1,32.5,8.2,59.6,0,6.8,Bachelor's,Yes,Yes,Public,38.0,At Risk,Fail
+STU1238,21,Male,14.8,80.9,50.3,5.2,65.2,2,2.8,Bachelor's,Yes,No,Public,51.4,Average,Pass
+STU1239,15,Female,5.7,82.2,49.0,7.7,59.3,0,3.6,Bachelor's,Yes,Yes,Public,59.6,Average,Pass
+STU1240,15,Male,8.4,80.5,47.3,6.8,74.7,1,4.3,Master's,Yes,No,Public,61.1,Average,Pass
+STU1241,22,Other,1.3,71.1,43.7,8.0,74.8,2,3.9,Bachelor's,Yes,Yes,Public,51.9,Average,Pass
+STU1242,19,Female,6.0,77.1,70.9,6.1,79.2,3,3.0,Bachelor's,Yes,No,Public,60.1,Average,Pass
+STU1243,19,Female,1.0,70.6,47.5,6.8,65.7,2,8.2,Some College,Yes,No,Public,47.4,At Risk,Fail
+STU1244,18,Female,7.3,75.1,46.0,6.7,65.5,2,3.3,High School,No,Yes,Public,48.9,At Risk,Fail
+STU1245,18,Female,30.2,100.0,84.7,6.4,100.0,3,5.2,Bachelor's,Yes,No,Public,92.6,Excellent,Pass
+STU1246,20,Female,1.0,68.0,46.8,5.4,59.3,0,5.8,High School,Yes,Yes,Public,38.1,At Risk,Fail
+STU1247,19,Male,5.7,73.1,70.2,6.2,71.8,0,6.6,Some College,Yes,Yes,Public,58.4,Average,Pass
+STU1248,16,Female,17.0,100.0,78.3,7.6,100.0,3,3.8,High School,Yes,No,Private,79.8,Good,Pass
+STU1249,20,Male,27.8,100.0,83.9,6.8,100.0,7,2.5,High School,No,Yes,Private,94.0,Excellent,Pass
+STU1250,20,Female,13.1,62.0,61.3,6.5,62.2,0,7.7,Bachelor's,Yes,Yes,Private,58.7,Average,Pass
+STU1251,15,Female,9.9,71.4,60.1,4.9,83.9,0,3.0,Bachelor's,Yes,Yes,Public,62.1,Average,Pass
+STU1252,18,Female,15.5,82.0,89.0,6.7,80.1,1,3.7,Some College,Yes,Yes,Public,77.6,Good,Pass
+STU1253,21,Male,30.0,100.0,79.2,8.6,96.5,2,1.4,High School,Yes,No,Public,84.5,Good,Pass
+STU1254,19,Female,11.1,82.7,63.7,7.7,72.1,6,2.6,Some College,Yes,No,Public,71.5,Good,Pass
+STU1255,16,Female,9.1,68.1,73.7,7.0,71.7,2,3.5,Some College,Yes,No,Public,70.2,Good,Pass
+STU1256,15,Male,18.8,82.8,69.2,7.5,78.2,1,6.2,Bachelor's,No,Yes,Public,70.4,Good,Pass
+STU1257,19,Male,12.3,81.8,63.5,6.2,83.9,1,3.6,Bachelor's,No,Yes,Public,63.4,Average,Pass
+STU1258,18,Female,14.1,84.2,69.1,8.9,73.9,3,7.4,Bachelor's,Yes,No,Public,58.4,Average,Pass
+STU1259,22,Male,15.8,75.6,70.1,9.5,88.6,2,7.3,Bachelor's,Yes,No,Public,68.2,Average,Pass
+STU1260,19,Female,1.0,65.9,38.2,7.0,67.8,0,9.8,PhD,Yes,Yes,Public,33.4,At Risk,Fail
+STU1261,22,Female,13.6,67.7,52.8,10.0,68.0,2,7.2,Bachelor's,Yes,Yes,Private,54.5,Average,Pass
+STU1262,16,Male,12.1,82.6,39.1,6.3,80.4,3,7.9,Bachelor's,Yes,No,Public,52.1,Average,Pass
+STU1263,18,Female,17.8,81.7,74.1,5.7,81.5,2,4.5,Bachelor's,No,No,Public,60.3,Average,Pass
+STU1264,16,Female,15.1,71.0,57.7,6.2,80.0,4,5.0,High School,Yes,Yes,Private,64.7,Average,Pass
+STU1265,19,Male,18.7,82.9,69.4,6.9,77.7,1,4.2,PhD,Yes,No,Public,80.4,Good,Pass
+STU1266,16,Female,17.8,98.6,60.6,10.0,90.7,5,3.3,Some College,Yes,Yes,Public,70.5,Good,Pass
+STU1267,18,Male,19.3,74.3,57.2,6.8,76.4,1,4.3,Some College,Yes,Yes,Private,68.9,Average,Pass
+STU1268,17,Male,11.6,77.3,65.2,6.2,79.9,1,5.0,PhD,Yes,No,Public,73.2,Good,Pass
+STU1269,16,Male,7.9,91.5,60.2,6.1,72.7,1,3.5,Bachelor's,Yes,Yes,Public,65.9,Average,Pass
+STU1270,15,Male,1.0,81.6,67.1,8.4,81.4,1,2.2,High School,Yes,Yes,Private,59.0,Average,Pass
+STU1271,19,Male,9.9,80.2,64.0,8.1,73.5,3,5.4,High School,Yes,No,Private,64.5,Average,Pass
+STU1272,22,Other,11.7,86.9,90.9,6.6,90.5,3,2.9,High School,Yes,No,Private,81.6,Good,Pass
+STU1273,16,Female,15.4,79.9,64.8,4.9,75.9,0,3.4,Bachelor's,Yes,Yes,Private,67.9,Average,Pass
+STU1274,18,Female,15.4,96.0,98.6,6.2,95.4,6,2.1,High School,Yes,No,Public,91.2,Excellent,Pass
+STU1275,16,Male,19.1,100.0,74.6,9.4,100.0,3,2.2,PhD,Yes,No,Private,73.4,Good,Pass
+STU1276,21,Male,18.3,93.6,54.1,8.0,76.8,1,5.5,PhD,Yes,No,Public,64.1,Average,Pass
+STU1277,18,Female,5.1,83.2,54.6,7.0,78.7,2,4.6,Bachelor's,No,No,Public,54.6,Average,Pass
+STU1278,22,Male,10.2,62.1,39.1,9.0,71.7,0,6.9,Bachelor's,Yes,No,Private,44.3,At Risk,Fail
+STU1279,16,Female,17.5,100.0,78.6,9.6,100.0,6,3.4,Some College,Yes,Yes,Private,69.6,Average,Pass
+STU1280,15,Male,15.2,80.4,61.3,7.1,82.1,5,3.8,High School,Yes,Yes,Private,67.9,Average,Pass
+STU1281,19,Female,19.4,79.0,52.5,7.2,77.3,4,4.0,Bachelor's,Yes,No,Public,66.7,Average,Pass
+STU1282,20,Female,9.5,64.8,64.2,6.1,59.2,0,3.9,High School,Yes,No,Public,52.0,Average,Pass
+STU1283,22,Female,19.3,95.5,70.6,7.0,90.8,7,3.9,High School,Yes,Yes,Public,75.5,Good,Pass
+STU1284,21,Female,12.5,89.2,55.2,5.5,78.4,3,5.0,Some College,Yes,Yes,Public,60.2,Average,Pass
+STU1285,22,Female,6.0,69.5,62.9,5.2,74.9,4,6.6,High School,Yes,No,Private,53.4,Average,Pass
+STU1286,20,Female,14.6,83.7,54.1,5.0,77.6,2,2.7,Some College,Yes,Yes,Private,58.9,Average,Pass
+STU1287,17,Female,10.5,84.4,79.1,8.4,73.3,1,1.8,Bachelor's,Yes,Yes,Public,78.7,Good,Pass
+STU1288,18,Female,13.4,76.9,59.6,5.3,90.9,2,3.4,Master's,No,No,Public,59.6,Average,Pass
+STU1289,16,Female,10.6,72.9,57.8,9.3,73.6,3,6.5,Bachelor's,Yes,No,Public,54.3,Average,Pass
+STU1290,18,Female,13.0,83.4,68.2,6.2,68.3,1,4.6,Master's,Yes,No,Public,60.8,Average,Pass
+STU1291,17,Female,7.8,78.2,69.0,9.0,68.0,5,3.3,Some College,Yes,No,Public,64.2,Average,Pass
+STU1292,15,Female,5.9,71.3,74.9,6.7,87.8,0,2.0,Master's,Yes,Yes,Private,74.3,Good,Pass
+STU1293,16,Female,24.2,100.0,80.6,5.6,100.0,7,1.9,Bachelor's,Yes,No,Public,82.4,Good,Pass
+STU1294,19,Female,5.3,55.3,44.1,8.1,56.8,2,5.4,High School,Yes,Yes,Private,49.3,At Risk,Fail
+STU1295,17,Female,4.2,91.7,70.6,8.7,86.7,3,5.8,PhD,Yes,Yes,Public,68.7,Average,Pass
+STU1296,22,Male,16.7,71.3,69.8,6.1,86.0,2,5.5,Some College,Yes,No,Private,74.5,Good,Pass
+STU1297,18,Other,20.7,82.1,67.8,6.8,84.0,1,2.4,High School,Yes,No,Public,72.7,Good,Pass
+STU1298,22,Male,14.9,72.2,48.4,6.0,74.5,4,5.6,Some College,Yes,No,Private,55.0,Average,Pass
+STU1299,20,Male,2.9,58.3,53.2,6.6,61.2,2,6.7,Some College,Yes,Yes,Public,48.9,At Risk,Fail
+STU1300,15,Male,11.2,79.9,69.8,7.3,85.3,5,2.2,Some College,Yes,No,Private,76.7,Good,Pass
+STU1301,16,Female,23.4,100.0,80.2,7.0,90.4,7,2.5,Bachelor's,Yes,No,Private,87.7,Excellent,Pass
+STU1302,20,Male,7.2,69.1,62.0,4.7,66.5,2,6.1,Master's,No,No,Public,41.1,At Risk,Fail
+STU1303,19,Male,19.0,82.0,61.5,6.6,95.9,4,3.7,Some College,Yes,No,Public,73.4,Good,Pass
+STU1304,17,Male,11.4,63.6,78.2,7.8,69.4,1,2.0,Bachelor's,Yes,Yes,Public,70.1,Good,Pass
+STU1305,19,Male,8.5,66.7,65.1,6.8,71.5,3,4.4,Some College,Yes,No,Private,56.1,Average,Pass
+STU1306,22,Female,10.6,67.8,58.0,6.5,68.7,4,6.1,Master's,Yes,No,Public,59.7,Average,Pass
+STU1307,18,Male,14.5,73.1,58.7,6.0,67.7,2,6.8,High School,No,No,Public,48.9,At Risk,Fail
+STU1308,15,Male,21.7,90.3,63.8,6.7,80.5,4,2.1,High School,Yes,No,Public,67.2,Average,Pass
+STU1309,17,Female,17.6,67.8,70.8,8.8,88.5,2,2.9,Bachelor's,Yes,No,Public,70.4,Good,Pass
+STU1310,22,Male,31.1,95.0,87.4,6.1,91.7,3,2.3,Bachelor's,Yes,Yes,Private,94.9,Excellent,Pass
+STU1311,21,Female,17.1,99.2,84.8,8.2,91.0,7,3.6,Master's,No,Yes,Private,90.7,Excellent,Pass
+STU1312,21,Other,22.4,97.7,68.7,7.2,79.4,3,3.9,Bachelor's,Yes,No,Private,81.9,Good,Pass
+STU1313,22,Male,19.5,80.7,63.5,7.7,100.0,4,3.5,Master's,Yes,No,Private,78.9,Good,Pass
+STU1314,15,Female,21.6,78.3,56.0,6.3,86.9,2,2.2,Some College,Yes,No,Private,71.4,Good,Pass
+STU1315,17,Male,24.2,81.2,94.2,6.9,82.7,3,4.0,High School,Yes,Yes,Public,83.4,Good,Pass
+STU1316,15,Female,11.1,79.6,52.5,7.0,65.2,1,3.4,High School,Yes,Yes,Private,56.0,Average,Pass
+STU1317,15,Male,22.3,71.8,80.3,6.5,73.3,3,3.9,High School,Yes,No,Public,68.8,Average,Pass
+STU1318,21,Male,12.6,88.5,49.8,7.3,76.3,1,7.3,Some College,Yes,No,Public,54.9,Average,Pass
+STU1319,22,Male,14.9,89.8,74.7,7.8,88.9,4,1.3,Bachelor's,Yes,Yes,Private,86.8,Excellent,Pass
+STU1320,16,Male,6.1,70.0,59.6,9.4,65.2,0,4.9,Some College,Yes,No,Public,56.2,Average,Pass
+STU1321,20,Female,23.5,100.0,66.4,7.6,89.0,1,1.6,Bachelor's,Yes,Yes,Public,75.7,Good,Pass
+STU1322,19,Female,17.4,79.3,79.1,4.9,80.7,4,4.6,Bachelor's,Yes,Yes,Public,69.3,Average,Pass
+STU1323,15,Female,15.0,94.2,79.0,8.7,89.6,3,4.7,Bachelor's,Yes,Yes,Public,76.8,Good,Pass
+STU1324,22,Female,17.2,81.4,78.3,7.0,87.2,2,3.8,Bachelor's,Yes,Yes,Private,78.0,Good,Pass
+STU1325,21,Female,24.4,85.5,82.6,9.8,86.8,3,2.4,Some College,No,Yes,Public,74.2,Good,Pass
+STU1326,19,Female,15.4,82.3,79.9,8.9,100.0,4,5.5,Some College,Yes,No,Public,80.8,Good,Pass
+STU1327,20,Female,17.1,85.1,64.5,6.2,61.5,4,6.1,Bachelor's,Yes,No,Public,64.3,Average,Pass
+STU1328,18,Female,14.8,85.5,64.0,7.9,78.7,2,5.4,Bachelor's,Yes,No,Public,68.4,Average,Pass
+STU1329,21,Male,7.6,73.2,70.1,6.2,69.3,0,6.3,Some College,Yes,Yes,Public,58.6,Average,Pass
+STU1330,18,Female,17.0,68.8,54.7,7.0,67.1,2,0.5,Some College,Yes,Yes,Public,59.5,Average,Pass
+STU1331,22,Male,20.1,100.0,89.1,8.2,94.1,3,2.7,Bachelor's,Yes,Yes,Public,89.2,Excellent,Pass
+STU1332,15,Female,22.2,75.6,77.3,8.5,81.7,1,2.1,Bachelor's,Yes,No,Public,80.5,Good,Pass
+STU1333,16,Female,2.4,62.5,48.5,8.0,60.5,3,3.6,High School,Yes,Yes,Public,54.6,Average,Pass
+STU1334,22,Male,6.6,67.9,57.4,7.0,68.8,0,7.3,Some College,Yes,No,Public,46.5,At Risk,Fail
+STU1335,17,Female,19.2,96.9,66.4,10.0,67.8,2,3.6,Master's,Yes,No,Private,64.9,Average,Pass
+STU1336,17,Female,15.2,85.8,45.1,6.4,80.1,2,8.0,High School,No,No,Public,50.7,Average,Pass
+STU1337,21,Male,6.8,71.7,62.4,5.1,75.2,5,2.8,Master's,Yes,Yes,Public,64.3,Average,Pass
+STU1338,16,Female,11.4,78.3,70.7,5.5,84.1,2,2.3,High School,Yes,Yes,Private,68.4,Average,Pass
+STU1339,19,Female,22.7,77.7,77.4,9.0,73.8,1,4.3,Bachelor's,No,Yes,Public,73.1,Good,Pass
+STU1340,17,Male,14.2,86.8,71.7,7.1,77.6,2,3.2,Some College,Yes,Yes,Public,67.2,Average,Pass
+STU1341,16,Female,1.0,62.8,41.1,6.8,63.5,2,6.7,High School,Yes,No,Private,37.9,At Risk,Fail
+STU1342,22,Male,19.8,89.9,65.7,6.5,100.0,1,3.8,Master's,Yes,No,Public,66.3,Average,Pass
+STU1343,16,Female,11.8,88.9,68.1,6.6,88.0,1,3.9,Some College,Yes,No,Private,69.2,Average,Pass
+STU1344,15,Male,6.7,82.9,64.2,6.3,88.8,3,3.4,PhD,Yes,Yes,Private,61.5,Average,Pass
+STU1345,20,Male,16.2,99.2,100.0,8.0,98.8,6,3.0,Some College,Yes,No,Private,98.0,Excellent,Pass
+STU1346,21,Male,3.3,57.9,30.9,6.6,47.9,2,7.0,Master's,Yes,No,Private,44.1,At Risk,Fail
+STU1347,16,Male,2.0,80.3,54.2,7.5,79.0,2,7.1,Master's,No,Yes,Public,51.6,Average,Pass
+STU1348,20,Female,15.6,82.0,67.4,7.6,74.2,2,3.4,Bachelor's,No,No,Private,62.5,Average,Pass
+STU1349,19,Male,1.0,71.2,68.8,6.3,51.9,2,5.1,High School,Yes,Yes,Public,51.7,Average,Pass
+STU1350,21,Female,29.5,96.6,69.0,5.7,83.5,3,2.1,Bachelor's,Yes,No,Public,84.5,Good,Pass
+STU1351,16,Male,26.3,84.7,73.9,5.4,88.3,4,6.0,Bachelor's,Yes,No,Public,74.1,Good,Pass
+STU1352,22,Male,13.3,94.6,77.2,10.0,86.6,0,4.4,PhD,No,No,Public,72.2,Good,Pass
+STU1353,19,Female,12.3,63.6,63.2,8.7,69.5,4,2.0,Some College,Yes,No,Public,62.1,Average,Pass
+STU1354,21,Male,13.6,79.4,86.3,8.8,83.9,2,0.7,Some College,No,Yes,Public,70.6,Good,Pass
+STU1355,17,Female,18.1,87.9,88.8,6.5,79.4,7,2.0,High School,Yes,No,Public,81.7,Good,Pass
+STU1356,22,Male,23.9,71.4,64.2,7.2,72.3,3,4.3,Bachelor's,Yes,No,Public,62.3,Average,Pass
+STU1357,20,Male,13.0,79.7,70.3,6.2,74.2,1,3.9,PhD,Yes,Yes,Private,79.1,Good,Pass
+STU1358,16,Female,14.0,80.3,51.1,5.6,68.8,2,4.7,High School,Yes,Yes,Public,55.9,Average,Pass
+STU1359,22,Male,5.0,84.1,57.9,6.3,66.0,1,4.7,Bachelor's,Yes,No,Private,60.4,Average,Pass
+STU1360,21,Male,18.7,80.9,56.9,8.6,67.5,3,6.4,Master's,No,No,Private,60.3,Average,Pass
+STU1361,17,Female,1.0,87.9,62.6,8.0,81.2,0,5.5,High School,Yes,Yes,Private,51.1,Average,Pass
+STU1362,19,Male,13.9,86.7,54.0,6.1,86.4,1,4.0,High School,Yes,No,Public,66.3,Average,Pass
+STU1363,18,Female,19.0,85.2,80.3,6.9,77.1,0,5.0,Bachelor's,Yes,No,Private,70.7,Good,Pass
+STU1364,19,Male,5.3,73.1,38.8,7.7,63.8,0,2.8,Bachelor's,Yes,Yes,Private,54.2,Average,Pass
+STU1365,22,Female,17.5,85.8,66.1,6.4,90.7,1,4.2,High School,Yes,Yes,Private,72.6,Good,Pass
+STU1366,22,Male,27.5,100.0,69.9,7.5,86.4,4,3.1,Master's,No,No,Private,81.5,Good,Pass
+STU1367,16,Male,3.4,73.6,50.1,7.4,72.2,4,5.7,Bachelor's,No,No,Public,46.8,At Risk,Fail
+STU1368,22,Female,19.8,60.8,68.3,7.4,66.8,3,2.5,Master's,Yes,No,Public,69.5,Average,Pass
+STU1369,18,Female,8.2,69.0,73.7,7.4,84.9,3,3.6,Master's,Yes,Yes,Private,68.6,Average,Pass
+STU1370,20,Male,24.6,85.6,85.8,6.5,87.6,1,4.0,Master's,Yes,No,Public,84.2,Good,Pass
+STU1371,21,Male,14.8,62.4,80.9,6.5,70.5,3,4.9,Bachelor's,No,No,Private,68.5,Average,Pass
+STU1372,18,Female,18.5,100.0,72.6,6.1,92.9,2,4.7,Some College,Yes,No,Public,73.8,Good,Pass
+STU1373,18,Female,16.5,93.1,89.2,5.5,87.5,0,4.5,Bachelor's,Yes,Yes,Public,73.9,Good,Pass
+STU1374,18,Female,18.2,83.1,60.9,7.1,84.3,2,3.4,High School,No,No,Public,72.5,Good,Pass
+STU1375,21,Other,17.9,76.8,78.9,8.1,71.3,2,4.7,Bachelor's,No,Yes,Public,65.2,Average,Pass
+STU1376,18,Female,21.7,100.0,85.8,6.0,100.0,5,1.8,High School,Yes,Yes,Private,81.4,Good,Pass
+STU1377,17,Male,11.8,70.3,55.0,7.4,81.2,4,4.6,Bachelor's,Yes,No,Public,62.5,Average,Pass
+STU1378,17,Female,1.0,55.8,50.8,7.6,46.6,2,7.2,High School,Yes,No,Private,39.3,At Risk,Fail
+STU1379,16,Male,16.5,88.5,91.8,5.3,90.5,2,2.7,Some College,Yes,Yes,Public,82.3,Good,Pass
+STU1380,18,Female,7.7,78.0,69.9,6.7,70.7,3,5.1,High School,Yes,No,Private,65.4,Average,Pass
+STU1381,15,Female,9.0,86.9,69.2,9.0,70.4,2,5.5,Bachelor's,Yes,Yes,Public,65.4,Average,Pass
+STU1382,15,Male,18.8,100.0,81.0,8.0,78.2,2,4.1,Master's,Yes,Yes,Public,83.4,Good,Pass
+STU1383,20,Male,7.7,75.7,54.2,4.6,56.6,2,7.4,High School,Yes,Yes,Public,44.1,At Risk,Fail
+STU1384,15,Female,8.1,70.4,55.7,7.6,61.2,2,8.7,Master's,Yes,Yes,Public,62.1,Average,Pass
+STU1385,19,Female,15.2,75.6,54.3,5.9,50.8,2,6.7,Master's,Yes,No,Private,56.9,Average,Pass
+STU1386,21,Female,1.0,68.9,59.6,7.7,69.0,3,4.2,Some College,No,No,Private,48.1,At Risk,Fail
+STU1387,20,Female,18.5,70.2,78.6,6.4,87.7,3,4.5,Bachelor's,Yes,No,Public,74.0,Good,Pass
+STU1388,18,Female,16.8,80.1,56.0,7.1,87.9,2,4.4,Some College,No,Yes,Public,53.2,Average,Pass
+STU1389,16,Male,19.4,76.9,67.7,6.5,77.8,3,4.8,High School,Yes,Yes,Public,68.1,Average,Pass
+STU1390,22,Female,10.1,63.9,38.0,6.8,47.4,0,7.6,Bachelor's,Yes,Yes,Public,47.7,At Risk,Fail
+STU1391,21,Male,1.2,53.7,44.4,6.0,56.7,2,3.8,High School,No,No,Public,37.4,At Risk,Fail
+STU1392,19,Female,15.1,77.8,82.2,6.9,78.0,7,6.3,Master's,Yes,Yes,Public,78.1,Good,Pass
+STU1393,15,Female,8.0,82.0,56.5,5.7,76.1,1,7.3,Master's,Yes,Yes,Public,57.7,Average,Pass
+STU1394,15,Male,19.3,98.6,72.0,7.8,98.8,1,4.6,Master's,Yes,No,Private,84.6,Good,Pass
+STU1395,17,Female,8.6,73.2,80.6,7.4,75.7,3,4.4,Bachelor's,Yes,No,Public,75.1,Good,Pass
+STU1396,16,Male,18.4,71.9,47.8,5.3,55.0,1,3.7,Bachelor's,Yes,Yes,Public,55.5,Average,Pass
+STU1397,21,Female,17.8,81.1,69.0,8.4,76.0,2,3.5,PhD,Yes,Yes,Public,73.1,Good,Pass
+STU1398,16,Male,12.9,89.1,71.9,6.9,84.2,3,5.0,Some College,Yes,No,Public,61.6,Average,Pass
+STU1399,17,Male,15.6,83.9,44.0,7.4,82.5,2,4.6,High School,Yes,No,Public,63.2,Average,Pass
+STU1400,22,Male,9.6,69.2,49.3,7.8,59.4,1,5.9,Bachelor's,Yes,Yes,Public,55.7,Average,Pass
+STU1401,21,Female,19.3,85.2,74.6,7.4,65.5,3,5.3,Some College,Yes,No,Public,71.6,Good,Pass
+STU1402,16,Female,30.5,90.3,77.6,8.5,77.8,3,5.3,Some College,Yes,Yes,Private,78.6,Good,Pass
+STU1403,18,Female,24.1,87.8,78.2,6.9,76.3,2,4.6,High School,Yes,Yes,Private,81.1,Good,Pass
+STU1404,19,Male,9.2,71.1,70.2,8.2,75.6,1,3.1,Bachelor's,Yes,Yes,Private,67.7,Average,Pass
+STU1405,20,Female,19.7,87.6,73.5,7.3,79.8,3,4.9,Some College,Yes,Yes,Public,74.7,Good,Pass
+STU1406,22,Female,15.8,76.9,68.5,7.6,69.2,1,7.1,High School,Yes,Yes,Public,63.0,Average,Pass
+STU1407,21,Female,8.9,78.1,61.8,7.5,69.7,3,4.3,High School,Yes,Yes,Public,63.9,Average,Pass
+STU1408,22,Female,12.3,84.0,75.8,8.7,87.0,2,5.6,Some College,Yes,No,Public,65.3,Average,Pass
+STU1409,15,Female,3.3,71.5,39.1,7.5,57.7,2,4.7,Master's,Yes,Yes,Private,52.3,Average,Pass
+STU1410,16,Female,11.1,72.0,64.4,6.3,65.2,2,5.3,Some College,No,No,Private,53.8,Average,Pass
+STU1411,19,Female,1.0,76.7,64.9,6.1,64.2,0,4.6,Bachelor's,No,No,Public,44.8,At Risk,Fail
+STU1412,15,Male,1.0,71.9,54.6,6.6,53.8,4,8.3,Bachelor's,Yes,Yes,Public,49.4,At Risk,Fail
+STU1413,17,Female,13.2,78.9,55.0,6.1,62.8,5,7.2,Some College,Yes,Yes,Public,53.7,Average,Pass
+STU1414,16,Female,18.1,83.3,64.8,6.0,78.7,2,3.4,Master's,Yes,No,Public,72.4,Good,Pass
+STU1415,22,Male,19.3,86.9,75.1,4.6,72.5,5,6.2,Bachelor's,No,No,Private,62.8,Average,Pass
+STU1416,15,Male,8.3,86.4,73.2,5.4,95.2,3,6.4,Bachelor's,Yes,No,Public,58.1,Average,Pass
+STU1417,16,Female,31.0,100.0,80.6,9.6,80.1,3,3.2,High School,Yes,Yes,Public,86.9,Excellent,Pass
+STU1418,16,Male,13.5,94.8,73.9,6.6,88.3,3,3.2,High School,Yes,Yes,Public,75.8,Good,Pass
+STU1419,16,Male,3.9,86.0,69.3,9.3,78.0,3,5.3,PhD,Yes,Yes,Public,66.1,Average,Pass
+STU1420,19,Male,20.8,94.8,69.9,7.8,89.4,4,1.8,Master's,No,No,Public,81.4,Good,Pass
+STU1421,17,Male,9.0,81.0,73.0,7.1,85.9,1,4.3,PhD,No,No,Private,73.7,Good,Pass
+STU1422,22,Male,9.5,71.8,70.3,5.2,65.5,1,8.1,Master's,Yes,Yes,Public,55.6,Average,Pass
+STU1423,17,Female,10.6,78.3,75.3,7.0,69.4,1,4.0,High School,Yes,No,Public,67.6,Average,Pass
+STU1424,19,Female,5.4,72.6,57.2,9.0,68.3,0,6.8,Master's,Yes,Yes,Public,55.1,Average,Pass
+STU1425,20,Male,5.3,82.7,43.5,8.7,82.9,1,5.8,Some College,Yes,No,Public,50.4,Average,Pass
+STU1426,20,Other,14.2,80.4,64.1,7.3,84.2,4,4.3,Master's,No,Yes,Public,62.3,Average,Pass
+STU1427,21,Female,16.7,84.1,94.8,5.9,83.8,1,3.8,High School,Yes,No,Public,76.8,Good,Pass
+STU1428,16,Female,28.2,93.0,75.8,6.3,94.3,2,5.2,Some College,Yes,No,Public,82.9,Good,Pass
+STU1429,19,Male,5.9,58.7,50.9,5.8,60.9,2,6.2,Bachelor's,Yes,No,Public,48.1,At Risk,Fail
+STU1430,21,Female,11.4,97.6,83.6,8.6,84.6,1,4.9,Master's,Yes,Yes,Private,75.0,Good,Pass
+STU1431,21,Male,1.0,67.8,60.9,8.8,58.9,0,7.5,Bachelor's,Yes,No,Private,51.5,Average,Pass
+STU1432,19,Male,15.6,92.8,94.5,7.4,90.4,3,3.4,Some College,Yes,No,Private,84.4,Good,Pass
+STU1433,20,Male,7.2,82.1,57.7,6.7,77.6,3,2.8,Some College,No,Yes,Public,51.6,Average,Pass
+STU1434,21,Male,1.0,67.9,37.4,8.5,57.8,2,8.4,PhD,Yes,Yes,Private,46.1,At Risk,Fail
+STU1435,19,Male,21.4,88.0,87.4,6.2,77.1,2,3.6,Some College,Yes,No,Public,74.1,Good,Pass
+STU1436,22,Male,2.3,69.6,48.3,7.0,70.0,2,6.0,Some College,Yes,Yes,Public,55.2,Average,Pass
+STU1437,16,Male,18.0,68.7,58.5,7.5,55.8,3,3.6,Bachelor's,Yes,Yes,Public,68.9,Average,Pass
+STU1438,17,Male,9.2,85.7,54.1,5.9,63.9,0,5.7,Some College,Yes,Yes,Public,52.9,Average,Pass
+STU1439,15,Male,10.4,76.4,69.0,6.2,66.1,3,3.2,Bachelor's,Yes,Yes,Private,69.2,Average,Pass
+STU1440,15,Female,11.3,93.6,76.3,6.4,85.3,2,3.9,Some College,Yes,Yes,Public,82.0,Good,Pass
+STU1441,18,Male,16.7,90.5,68.4,8.7,91.1,2,3.4,Master's,Yes,No,Public,79.0,Good,Pass
+STU1442,16,Female,15.7,80.5,65.6,9.4,84.2,2,2.6,Master's,Yes,Yes,Private,74.0,Good,Pass
+STU1443,18,Male,12.6,87.5,81.3,7.3,92.3,4,3.4,PhD,Yes,No,Public,91.5,Excellent,Pass
+STU1444,18,Male,21.8,92.6,100.0,7.1,95.8,4,0.5,Bachelor's,No,Yes,Private,91.5,Excellent,Pass
+STU1445,19,Female,4.1,68.8,69.0,6.3,80.2,2,2.8,Some College,No,Yes,Private,61.6,Average,Pass
+STU1446,22,Female,1.0,67.0,51.4,6.8,75.1,0,6.7,Bachelor's,Yes,Yes,Private,44.6,At Risk,Fail
+STU1447,21,Female,14.2,94.8,64.9,6.7,83.6,5,3.7,Master's,Yes,No,Private,69.1,Average,Pass
+STU1448,18,Male,14.0,74.2,56.5,6.9,66.8,3,2.9,Bachelor's,Yes,No,Public,62.5,Average,Pass
+STU1449,17,Female,19.8,87.9,75.7,7.8,93.3,5,4.0,Bachelor's,No,Yes,Public,78.1,Good,Pass
+STU1450,21,Female,21.0,82.9,64.9,6.7,80.8,5,2.6,Bachelor's,Yes,Yes,Private,78.7,Good,Pass
+STU1451,15,Male,8.9,96.8,64.5,6.9,80.3,0,5.4,Bachelor's,Yes,Yes,Private,62.1,Average,Pass
+STU1452,19,Male,18.6,69.3,86.6,7.0,76.2,1,3.7,Bachelor's,Yes,Yes,Public,78.8,Good,Pass
+STU1453,18,Female,23.6,100.0,98.3,7.1,93.5,7,2.0,High School,No,No,Public,86.1,Excellent,Pass
+STU1454,16,Female,20.3,96.6,86.3,7.0,100.0,2,2.2,Bachelor's,Yes,Yes,Public,89.5,Excellent,Pass
+STU1455,19,Other,16.2,76.5,55.2,8.0,68.6,2,7.8,Bachelor's,Yes,No,Public,62.7,Average,Pass
+STU1456,17,Male,14.5,80.1,80.4,5.1,83.4,4,3.0,High School,Yes,No,Public,67.0,Average,Pass
+STU1457,16,Male,16.6,95.5,76.8,9.1,93.2,3,3.6,Master's,Yes,Yes,Private,78.2,Good,Pass
+STU1458,20,Female,9.8,79.6,40.7,7.1,57.3,2,6.1,Bachelor's,No,No,Private,54.8,Average,Pass
+STU1459,16,Female,15.1,85.3,76.3,7.9,74.5,2,2.5,High School,Yes,Yes,Public,77.4,Good,Pass
+STU1460,20,Female,13.1,89.5,75.5,7.9,73.3,1,1.9,Master's,Yes,No,Public,75.0,Good,Pass
+STU1461,16,Male,13.7,93.8,46.2,6.3,86.4,2,3.0,Bachelor's,Yes,Yes,Public,70.5,Good,Pass
+STU1462,18,Female,3.4,80.4,49.4,5.9,66.6,3,6.1,Bachelor's,Yes,No,Public,49.3,At Risk,Fail
+STU1463,21,Female,6.1,63.1,48.3,5.6,58.8,0,5.1,Some College,Yes,Yes,Public,42.2,At Risk,Fail
+STU1464,16,Male,1.0,67.3,51.2,6.4,44.9,2,5.7,Master's,Yes,Yes,Public,40.8,At Risk,Fail
+STU1465,21,Male,3.3,75.5,49.4,7.7,83.4,2,6.5,Some College,No,No,Public,47.7,At Risk,Fail
+STU1466,20,Male,10.5,70.6,53.3,6.3,71.5,2,3.4,Bachelor's,Yes,Yes,Public,62.2,Average,Pass
+STU1467,22,Female,16.0,66.0,69.8,7.7,75.4,2,4.3,High School,Yes,Yes,Public,72.1,Good,Pass
+STU1468,16,Female,25.0,81.3,81.9,4.8,90.4,2,0.5,Bachelor's,Yes,No,Public,74.2,Good,Pass
+STU1469,20,Female,17.2,91.0,82.8,6.9,83.9,2,3.7,Bachelor's,Yes,Yes,Public,84.3,Good,Pass
+STU1470,22,Female,6.3,75.2,45.3,8.2,81.6,3,5.4,Bachelor's,Yes,No,Public,54.4,Average,Pass
+STU1471,21,Male,18.9,74.5,56.8,7.0,64.6,1,5.0,Bachelor's,Yes,No,Public,58.9,Average,Pass
+STU1472,16,Female,1.0,85.9,68.9,6.1,76.3,3,2.9,Master's,Yes,No,Public,55.9,Average,Pass
+STU1473,21,Male,16.3,79.8,65.4,6.3,65.1,0,4.2,Bachelor's,Yes,Yes,Public,62.8,Average,Pass
+STU1474,15,Male,6.0,93.4,76.7,4.0,77.9,4,2.2,Some College,Yes,Yes,Public,55.0,Average,Pass
+STU1475,19,Other,10.4,89.2,67.4,6.1,79.3,2,3.3,PhD,Yes,No,Private,78.0,Good,Pass
+STU1476,18,Female,9.8,69.6,54.9,8.2,64.5,5,6.7,Bachelor's,Yes,Yes,Public,60.3,Average,Pass
+STU1477,19,Female,29.9,93.7,90.1,6.6,89.1,2,2.8,PhD,Yes,Yes,Public,90.0,Excellent,Pass
+STU1478,19,Female,16.1,76.7,39.5,6.3,46.7,2,3.2,PhD,No,Yes,Public,59.0,Average,Pass
+STU1479,15,Female,17.4,76.7,78.0,4.4,73.9,2,3.2,Master's,Yes,Yes,Private,62.0,Average,Pass
+STU1480,19,Female,29.2,91.5,100.0,5.7,100.0,3,0.5,Bachelor's,Yes,No,Private,91.5,Excellent,Pass
+STU1481,22,Female,6.2,83.7,76.5,8.5,69.3,4,2.1,Bachelor's,Yes,No,Public,77.7,Good,Pass
+STU1482,18,Male,22.2,85.2,74.5,8.1,100.0,4,3.9,High School,Yes,No,Private,79.7,Good,Pass
+STU1483,17,Male,11.8,90.7,59.2,5.6,75.1,5,2.0,Bachelor's,Yes,No,Public,74.9,Good,Pass
+STU1484,22,Male,13.1,82.7,70.1,6.5,80.8,4,4.1,Bachelor's,Yes,Yes,Public,74.4,Good,Pass
+STU1485,15,Female,14.4,94.3,53.1,7.1,74.4,1,4.3,Bachelor's,Yes,Yes,Public,70.5,Good,Pass
+STU1486,18,Female,10.9,62.6,55.1,5.7,71.5,2,3.6,Master's,Yes,Yes,Public,62.5,Average,Pass
+STU1487,19,Female,14.1,75.5,63.9,4.6,78.8,2,5.2,High School,Yes,No,Private,55.6,Average,Pass
+STU1488,18,Female,6.9,96.1,76.7,7.0,100.0,4,2.5,Some College,Yes,Yes,Private,77.0,Good,Pass
+STU1489,22,Female,9.9,66.6,47.1,7.6,72.3,2,6.2,Bachelor's,Yes,No,Public,53.3,Average,Pass
+STU1490,18,Other,13.2,85.4,79.4,7.9,91.9,2,2.6,Some College,Yes,Yes,Private,75.7,Good,Pass
+STU1491,22,Female,17.7,87.0,81.7,8.3,100.0,2,2.7,High School,Yes,No,Public,79.4,Good,Pass
+STU1492,15,Female,17.4,78.6,84.2,5.4,81.7,1,3.1,High School,Yes,No,Public,69.8,Average,Pass
+STU1493,20,Male,7.1,80.5,68.4,7.1,86.1,4,5.5,Master's,Yes,No,Private,75.1,Good,Pass
+STU1494,19,Male,17.1,74.5,80.8,6.9,85.9,1,4.6,Bachelor's,Yes,Yes,Public,76.9,Good,Pass
+STU1495,16,Male,11.4,77.5,67.3,6.9,74.7,5,0.7,High School,Yes,No,Public,76.8,Good,Pass
+STU1496,16,Female,15.7,93.1,85.1,7.0,90.2,3,3.7,High School,No,Yes,Public,68.2,Average,Pass
+STU1497,20,Male,2.2,63.7,34.5,6.0,43.7,4,3.3,Bachelor's,Yes,Yes,Public,36.8,At Risk,Fail
+STU1498,20,Female,11.5,70.1,61.3,4.0,74.2,1,4.0,High School,Yes,Yes,Public,46.6,At Risk,Fail
+STU1499,19,Female,1.0,72.3,44.7,8.0,45.9,4,5.8,Bachelor's,No,Yes,Public,47.5,At Risk,Fail
+STU1500,15,Male,6.3,74.1,48.0,7.2,50.1,4,5.0,Master's,Yes,No,Public,52.8,Average,Pass
+STU1501,19,Male,19.8,84.3,84.5,5.7,91.3,6,3.7,High School,Yes,Yes,Public,73.1,Good,Pass
+STU1502,22,Female,15.7,78.3,81.4,7.8,76.2,5,4.4,Bachelor's,Yes,Yes,Public,76.4,Good,Pass
+STU1503,15,Male,17.9,67.3,62.2,6.4,68.0,4,3.7,High School,Yes,No,Private,60.1,Average,Pass
+STU1504,18,Female,8.2,72.6,48.5,6.3,63.0,0,4.4,Some College,Yes,No,Public,45.0,At Risk,Fail
+STU1505,18,Female,1.0,58.0,30.0,5.6,47.6,2,6.8,Master's,Yes,No,Public,38.0,At Risk,Fail
+STU1506,22,Female,11.9,82.7,70.7,7.6,65.6,2,2.5,Bachelor's,Yes,No,Private,69.8,Average,Pass
+STU1507,17,Male,21.7,99.0,94.7,6.7,100.0,5,1.3,Master's,Yes,Yes,Private,96.0,Excellent,Pass
+STU1508,18,Female,14.2,77.3,60.9,5.9,79.6,1,5.8,High School,Yes,No,Public,57.8,Average,Pass
+STU1509,20,Male,9.6,83.6,58.3,8.3,75.7,2,2.5,Some College,Yes,Yes,Private,65.9,Average,Pass
+STU1510,15,Female,10.4,80.5,54.3,7.0,72.1,3,3.3,Bachelor's,Yes,Yes,Private,62.1,Average,Pass
+STU1511,21,Male,7.7,69.2,49.9,6.6,59.5,0,4.7,Bachelor's,Yes,Yes,Public,51.0,Average,Pass
+STU1512,21,Male,10.0,66.1,61.0,7.8,79.9,4,7.4,PhD,Yes,No,Private,64.7,Average,Pass
+STU1513,20,Female,12.8,77.3,61.6,6.4,84.5,1,3.3,High School,No,Yes,Private,67.6,Average,Pass
+STU1514,20,Female,10.8,88.3,80.1,6.5,71.6,2,3.6,Master's,Yes,No,Public,76.0,Good,Pass
+STU1515,20,Female,32.3,82.0,63.3,7.6,80.2,3,2.0,Master's,Yes,Yes,Public,74.9,Good,Pass
+STU1516,21,Male,12.6,90.4,76.3,5.4,74.4,2,3.9,Bachelor's,Yes,Yes,Private,74.1,Good,Pass
+STU1517,22,Female,7.5,68.0,93.8,7.5,75.8,1,4.0,Some College,Yes,Yes,Private,75.6,Good,Pass
+STU1518,18,Male,2.7,70.7,69.0,6.1,58.5,4,3.5,Bachelor's,Yes,Yes,Public,55.9,Average,Pass
+STU1519,18,Female,22.3,87.3,75.1,8.3,85.2,3,4.8,Some College,No,Yes,Private,76.0,Good,Pass
+STU1520,20,Male,28.9,100.0,72.3,8.1,99.8,2,3.1,Master's,Yes,No,Private,88.9,Excellent,Pass
+STU1521,16,Female,5.7,63.4,42.9,7.4,59.2,1,6.3,Bachelor's,Yes,No,Private,47.9,At Risk,Fail
+STU1522,21,Male,15.5,78.8,52.8,5.1,67.9,7,4.5,Master's,No,Yes,Private,60.6,Average,Pass
+STU1523,21,Other,24.5,100.0,73.5,7.2,90.8,1,3.4,Bachelor's,Yes,No,Public,77.2,Good,Pass
+STU1524,20,Female,12.1,73.6,57.2,5.7,81.9,0,4.1,Bachelor's,No,Yes,Public,63.3,Average,Pass
+STU1525,17,Male,20.0,89.9,77.6,7.3,86.6,3,5.1,Bachelor's,Yes,Yes,Public,71.4,Good,Pass
+STU1526,17,Female,12.6,78.4,60.4,4.3,68.2,2,4.8,Bachelor's,Yes,Yes,Public,54.9,Average,Pass
+STU1527,18,Female,25.8,81.5,85.9,5.6,83.8,4,2.9,Master's,No,Yes,Public,79.7,Good,Pass
+STU1528,20,Male,16.6,78.5,55.6,8.5,69.2,4,3.4,High School,Yes,Yes,Private,69.1,Average,Pass
+STU1529,21,Male,12.1,93.4,62.2,7.6,85.5,3,3.2,PhD,Yes,No,Private,71.8,Good,Pass
+STU1530,20,Male,21.3,98.5,80.9,7.0,93.2,2,3.1,Master's,Yes,Yes,Public,89.5,Excellent,Pass
+STU1531,22,Female,21.6,76.7,60.3,6.0,73.4,4,5.7,Master's,Yes,No,Private,66.8,Average,Pass
+STU1532,22,Female,10.3,73.9,73.6,5.7,76.8,2,4.1,Bachelor's,Yes,Yes,Public,60.7,Average,Pass
+STU1533,20,Female,15.8,81.8,63.5,7.2,83.1,4,4.8,Master's,Yes,No,Public,66.4,Average,Pass
+STU1534,17,Male,18.9,91.0,55.4,6.8,70.5,0,4.1,Some College,Yes,No,Public,64.3,Average,Pass
+STU1535,19,Female,7.2,63.2,53.5,8.6,64.6,2,6.1,Bachelor's,Yes,Yes,Public,47.4,At Risk,Fail
+STU1536,18,Female,17.8,98.7,77.9,7.0,87.6,3,1.2,High School,Yes,Yes,Public,87.0,Excellent,Pass
+STU1537,20,Female,15.5,87.0,59.2,7.1,69.8,5,3.3,Some College,Yes,Yes,Private,74.8,Good,Pass
+STU1538,21,Female,23.4,96.2,66.5,5.7,92.5,6,1.2,Some College,Yes,No,Public,83.7,Good,Pass
+STU1539,17,Female,2.8,53.9,57.6,6.2,37.6,0,6.4,Some College,Yes,No,Public,46.5,At Risk,Fail
+STU1540,19,Female,6.6,66.2,47.6,7.1,78.2,1,3.6,Some College,Yes,Yes,Public,53.3,Average,Pass
+STU1541,15,Male,7.1,64.1,54.6,6.3,62.6,2,5.0,Master's,Yes,No,Public,49.8,At Risk,Fail
+STU1542,20,Male,9.4,74.5,59.2,6.4,61.9,2,3.2,Some College,Yes,Yes,Private,50.9,Average,Pass
+STU1543,18,Female,13.8,69.0,74.3,7.5,72.7,6,3.4,Bachelor's,Yes,Yes,Private,73.6,Good,Pass
+STU1544,18,Male,25.9,83.4,80.3,8.8,63.0,3,2.7,High School,Yes,No,Public,82.7,Good,Pass
+STU1545,19,Male,5.3,89.1,68.7,7.2,73.8,2,5.5,Bachelor's,Yes,Yes,Public,61.4,Average,Pass
+STU1546,16,Female,17.8,84.3,59.0,8.4,72.5,2,5.0,Master's,No,Yes,Public,63.7,Average,Pass
+STU1547,19,Female,10.9,77.3,78.6,7.9,68.2,5,4.2,Some College,No,No,Private,66.4,Average,Pass
+STU1548,20,Female,9.4,66.1,49.4,8.1,71.1,0,4.7,Bachelor's,Yes,Yes,Public,56.9,Average,Pass
+STU1549,17,Female,30.0,89.4,75.0,6.5,94.4,1,0.6,Master's,No,No,Public,83.6,Good,Pass
+STU1550,16,Male,12.8,85.4,60.7,7.0,83.6,4,2.9,Master's,No,Yes,Public,62.5,Average,Pass
+STU1551,18,Other,12.5,87.8,60.2,6.9,79.4,2,2.7,Some College,Yes,Yes,Public,62.9,Average,Pass
+STU1552,16,Female,16.8,90.5,72.3,7.8,87.0,3,4.1,Bachelor's,Yes,Yes,Public,82.7,Good,Pass
+STU1553,17,Male,11.5,92.3,72.6,8.1,81.6,2,4.8,Master's,Yes,No,Public,75.1,Good,Pass
+STU1554,20,Female,28.8,89.2,71.2,7.7,88.7,3,2.8,Some College,Yes,Yes,Public,80.5,Good,Pass
+STU1555,15,Male,11.0,82.0,69.8,8.1,71.5,1,6.1,Master's,Yes,Yes,Public,73.2,Good,Pass
+STU1556,20,Male,15.5,75.5,55.0,6.4,71.0,1,3.7,Some College,Yes,No,Public,54.8,Average,Pass
+STU1557,16,Female,3.7,73.8,70.2,8.0,70.8,5,4.0,Master's,Yes,No,Public,68.1,Average,Pass
+STU1558,22,Female,1.0,79.1,51.8,8.1,67.4,2,6.6,High School,No,No,Public,42.9,At Risk,Fail
+STU1559,20,Male,6.4,78.2,42.3,7.6,66.9,0,5.6,High School,Yes,No,Private,52.0,Average,Pass
+STU1560,17,Other,1.8,84.6,57.4,7.1,58.2,2,4.6,PhD,Yes,Yes,Private,49.0,At Risk,Fail
+STU1561,19,Female,20.9,83.8,56.6,7.9,81.9,3,6.9,Master's,Yes,No,Public,66.5,Average,Pass
+STU1562,15,Female,8.4,83.0,81.6,6.1,80.4,2,4.7,Master's,Yes,No,Private,74.0,Good,Pass
+STU1563,15,Female,9.3,79.4,66.5,7.3,96.3,2,3.9,PhD,No,No,Private,68.3,Average,Pass
+STU1564,22,Male,12.0,60.6,56.5,7.3,63.5,0,3.9,Some College,Yes,No,Private,62.3,Average,Pass
+STU1565,21,Male,15.9,99.4,81.1,5.8,90.8,1,5.3,Some College,Yes,Yes,Public,78.9,Good,Pass
+STU1566,16,Male,10.6,84.7,64.2,7.8,100.0,2,3.8,High School,Yes,Yes,Public,66.0,Average,Pass
+STU1567,17,Male,23.0,83.7,52.1,5.6,77.5,2,4.4,Bachelor's,Yes,No,Public,65.7,Average,Pass
+STU1568,16,Male,5.8,80.9,63.0,6.5,70.6,4,5.8,High School,Yes,Yes,Private,56.5,Average,Pass
+STU1569,18,Male,15.9,75.7,61.3,7.3,73.6,4,5.0,PhD,Yes,Yes,Public,69.4,Average,Pass
+STU1570,17,Female,14.0,75.2,57.5,6.3,89.1,3,4.8,High School,Yes,Yes,Public,65.5,Average,Pass
+STU1571,17,Male,9.9,81.1,58.7,6.9,55.3,2,6.8,High School,Yes,No,Public,51.3,Average,Pass
+STU1572,19,Female,15.9,82.7,70.3,7.2,79.9,3,4.9,Some College,Yes,No,Public,73.0,Good,Pass
+STU1573,16,Female,11.4,78.6,56.8,6.2,75.4,1,4.8,High School,Yes,No,Public,55.1,Average,Pass
+STU1574,22,Male,7.8,72.3,50.7,7.6,65.9,1,3.9,High School,Yes,No,Public,51.5,Average,Pass
+STU1575,20,Male,13.9,91.3,59.4,6.3,69.9,2,6.7,Bachelor's,Yes,No,Public,64.2,Average,Pass
+STU1576,21,Other,10.0,76.1,67.6,9.4,73.1,0,3.7,Some College,Yes,No,Private,59.5,Average,Pass
+STU1577,16,Female,15.3,80.6,88.6,7.2,86.9,3,3.4,Bachelor's,Yes,Yes,Public,77.8,Good,Pass
+STU1578,20,Male,30.2,100.0,75.1,6.0,82.5,4,1.1,Master's,No,No,Public,83.5,Good,Pass
+STU1579,21,Female,9.0,86.6,68.8,5.9,85.1,4,4.3,Bachelor's,Yes,Yes,Private,70.0,Good,Pass
+STU1580,16,Female,15.8,82.9,56.9,8.5,76.8,3,3.0,Bachelor's,Yes,Yes,Public,63.4,Average,Pass
+STU1581,21,Female,1.0,51.0,34.3,6.1,52.4,0,6.6,Some College,Yes,Yes,Private,36.2,At Risk,Fail
+STU1582,17,Male,1.8,79.6,54.9,5.3,72.7,2,5.7,High School,Yes,No,Private,45.2,At Risk,Fail
+STU1583,21,Female,8.3,82.3,67.2,8.0,78.1,3,3.1,Some College,Yes,No,Public,61.7,Average,Pass
+STU1584,18,Male,3.8,60.2,53.8,6.4,47.1,2,5.1,PhD,Yes,No,Public,38.8,At Risk,Fail
+STU1585,21,Female,15.7,85.2,75.9,8.0,89.4,2,5.6,Bachelor's,Yes,No,Public,77.1,Good,Pass
+STU1586,16,Female,19.7,100.0,87.7,8.6,97.6,4,0.5,Some College,Yes,No,Public,83.5,Good,Pass
+STU1587,18,Male,11.2,71.1,52.1,7.2,62.2,10,4.0,Some College,Yes,Yes,Public,58.9,Average,Pass
+STU1588,17,Female,5.9,67.9,54.4,9.7,66.3,1,6.2,Master's,Yes,No,Public,52.5,Average,Pass
+STU1589,16,Male,10.9,74.9,64.4,5.2,65.9,2,4.1,Bachelor's,Yes,No,Public,60.2,Average,Pass
+STU1590,17,Male,20.5,100.0,85.1,6.5,96.4,3,3.0,Bachelor's,Yes,No,Public,81.8,Good,Pass
+STU1591,18,Female,12.4,77.4,57.1,6.6,55.1,2,6.8,Master's,Yes,Yes,Public,61.6,Average,Pass
+STU1592,16,Male,16.3,94.4,70.5,9.8,79.5,3,2.8,Bachelor's,Yes,Yes,Public,81.2,Good,Pass
+STU1593,20,Male,23.0,98.5,73.9,9.5,97.7,5,1.8,Bachelor's,Yes,No,Public,87.5,Excellent,Pass
+STU1594,19,Male,1.0,77.0,39.2,8.3,69.5,6,4.8,High School,No,Yes,Private,50.6,Average,Pass
+STU1595,21,Male,1.9,63.3,56.3,5.9,56.1,2,4.8,High School,Yes,Yes,Public,46.5,At Risk,Fail
+STU1596,20,Male,5.7,78.7,75.5,6.2,83.7,3,6.5,PhD,Yes,Yes,Public,64.6,Average,Pass
+STU1597,16,Male,17.6,78.9,62.0,6.0,79.0,2,2.2,Bachelor's,Yes,Yes,Public,68.2,Average,Pass
+STU1598,15,Female,20.8,99.0,70.6,6.4,84.3,0,1.7,Some College,Yes,Yes,Public,77.5,Good,Pass
+STU1599,18,Male,11.1,85.6,70.7,8.9,71.7,2,2.0,Bachelor's,Yes,No,Public,64.6,Average,Pass
+STU1600,18,Male,2.1,60.9,36.6,6.5,46.6,2,7.8,High School,Yes,No,Private,32.3,At Risk,Fail
+STU1601,16,Male,12.7,85.9,83.8,7.1,84.6,1,2.8,Master's,Yes,No,Public,72.2,Good,Pass
+STU1602,21,Male,6.7,62.7,61.7,7.9,63.0,0,4.2,High School,Yes,Yes,Public,56.0,Average,Pass
+STU1603,19,Female,22.8,73.3,73.0,5.4,96.1,4,0.7,Master's,Yes,Yes,Public,76.4,Good,Pass
+STU1604,20,Male,9.4,82.3,57.8,7.0,66.5,3,4.4,Bachelor's,Yes,Yes,Private,61.8,Average,Pass
+STU1605,15,Other,20.7,72.6,54.3,5.7,63.0,2,6.0,Some College,No,Yes,Public,56.7,Average,Pass
+STU1606,21,Female,22.8,83.5,84.1,6.9,84.1,2,4.1,High School,Yes,Yes,Public,74.6,Good,Pass
+STU1607,16,Female,24.3,94.1,72.1,6.6,81.1,3,3.4,Master's,Yes,No,Private,77.7,Good,Pass
+STU1608,18,Male,19.6,96.0,72.2,6.5,83.8,4,1.5,High School,Yes,No,Private,80.8,Good,Pass
+STU1609,18,Female,3.2,70.9,53.8,7.0,67.4,2,5.2,High School,Yes,Yes,Public,54.7,Average,Pass
+STU1610,21,Male,19.7,100.0,64.6,7.5,86.1,3,3.9,Bachelor's,Yes,Yes,Private,75.6,Good,Pass
+STU1611,17,Female,6.9,76.2,57.0,6.6,67.7,4,3.7,Some College,Yes,Yes,Private,62.1,Average,Pass
+STU1612,16,Female,23.0,85.4,71.1,7.6,81.4,1,4.9,Some College,Yes,Yes,Public,70.9,Good,Pass
+STU1613,17,Male,8.5,70.8,36.3,5.8,49.7,4,6.8,Some College,Yes,Yes,Private,44.2,At Risk,Fail
+STU1614,17,Male,17.6,74.5,73.1,8.0,82.8,3,3.0,Master's,Yes,Yes,Public,77.0,Good,Pass
+STU1615,16,Male,10.4,81.8,57.1,6.7,71.1,2,6.0,Some College,Yes,Yes,Public,61.5,Average,Pass
+STU1616,16,Male,15.7,50.5,53.8,6.3,66.7,0,5.2,High School,Yes,No,Public,52.2,Average,Pass
+STU1617,16,Male,10.8,82.4,73.8,6.3,88.2,2,5.2,Some College,Yes,No,Private,69.8,Average,Pass
+STU1618,18,Male,24.1,83.2,71.0,6.9,78.1,3,6.9,High School,Yes,Yes,Public,66.6,Average,Pass
+STU1619,17,Male,9.9,69.5,72.3,9.1,77.1,2,3.2,Some College,Yes,Yes,Public,67.7,Average,Pass
+STU1620,18,Male,14.8,89.7,70.0,7.3,89.4,2,4.0,High School,No,Yes,Public,71.1,Good,Pass
+STU1621,20,Male,8.1,92.0,58.1,5.7,76.9,3,6.5,High School,Yes,Yes,Public,59.7,Average,Pass
+STU1622,16,Female,6.2,90.1,72.7,8.2,76.6,1,2.8,Some College,Yes,No,Private,66.4,Average,Pass
+STU1623,22,Female,18.5,77.8,73.4,6.6,82.3,1,3.1,Master's,Yes,No,Private,78.4,Good,Pass
+STU1624,21,Male,5.8,72.0,63.9,7.3,67.0,1,3.9,High School,Yes,No,Public,52.1,Average,Pass
+STU1625,16,Male,17.3,74.8,97.1,6.5,92.5,3,3.6,High School,Yes,No,Private,80.2,Good,Pass
+STU1626,17,Male,16.7,82.1,66.2,8.5,87.5,4,4.2,Master's,No,Yes,Private,71.4,Good,Pass
+STU1627,16,Female,8.6,75.5,72.4,6.3,78.9,1,4.3,Master's,Yes,Yes,Public,61.5,Average,Pass
+STU1628,17,Male,19.8,76.9,77.4,9.0,100.0,1,4.2,Bachelor's,Yes,Yes,Public,75.8,Good,Pass
+STU1629,17,Female,2.3,73.0,45.6,5.7,54.7,0,2.4,Some College,Yes,Yes,Public,45.5,At Risk,Fail
+STU1630,16,Male,1.0,64.0,37.7,6.3,41.6,4,5.0,Some College,Yes,No,Public,30.4,At Risk,Fail
+STU1631,15,Male,34.7,100.0,89.7,9.0,92.5,2,3.7,High School,Yes,Yes,Public,87.0,Excellent,Pass
+STU1632,18,Male,31.0,100.0,96.6,7.8,100.0,6,2.7,High School,Yes,Yes,Public,89.8,Excellent,Pass
+STU1633,20,Male,10.6,74.6,65.6,9.6,70.7,3,3.0,Some College,Yes,Yes,Private,72.9,Good,Pass
+STU1634,17,Female,1.0,80.4,43.6,6.4,47.1,0,6.8,Bachelor's,Yes,Yes,Public,41.6,At Risk,Fail
+STU1635,21,Female,12.2,78.4,59.2,7.3,82.4,1,6.4,Some College,Yes,No,Private,62.8,Average,Pass
+STU1636,17,Male,13.1,84.3,61.3,9.2,91.2,3,4.4,Bachelor's,Yes,Yes,Private,71.2,Good,Pass
+STU1637,22,Male,11.0,75.1,70.9,5.3,83.8,0,2.9,Some College,Yes,Yes,Public,65.2,Average,Pass
+STU1638,16,Male,10.8,77.1,62.3,5.0,74.4,4,6.5,Some College,Yes,Yes,Public,59.5,Average,Pass
+STU1639,19,Female,12.4,74.3,62.5,6.3,82.7,1,6.2,Master's,Yes,No,Private,57.4,Average,Pass
+STU1640,21,Female,12.1,81.8,78.7,8.1,75.5,2,2.4,Master's,Yes,Yes,Private,82.6,Good,Pass
+STU1641,15,Female,8.0,58.6,44.1,4.9,60.1,4,5.6,Some College,Yes,No,Public,46.2,At Risk,Fail
+STU1642,22,Female,12.0,82.1,77.8,7.9,99.3,1,5.2,Bachelor's,Yes,Yes,Public,74.3,Good,Pass
+STU1643,17,Female,28.2,100.0,85.7,8.1,96.3,3,2.5,Some College,Yes,Yes,Public,89.5,Excellent,Pass
+STU1644,18,Male,14.8,77.6,82.7,9.5,74.5,0,1.5,High School,Yes,No,Private,59.4,Average,Pass
+STU1645,20,Male,3.5,83.9,58.5,8.2,82.8,4,5.1,Bachelor's,Yes,Yes,Private,58.7,Average,Pass
+STU1646,20,Female,13.8,91.9,66.2,7.5,86.5,2,2.9,High School,Yes,Yes,Public,74.1,Good,Pass
+STU1647,15,Female,9.1,86.0,78.2,8.8,77.1,3,1.8,Some College,Yes,No,Public,76.3,Good,Pass
+STU1648,21,Female,8.3,74.2,39.5,7.4,58.2,4,3.3,Bachelor's,Yes,Yes,Public,57.8,Average,Pass
+STU1649,19,Male,13.7,86.6,67.0,6.6,75.7,2,5.8,High School,No,Yes,Private,62.9,Average,Pass
+STU1650,22,Female,20.9,78.6,59.4,5.7,73.6,2,3.3,High School,No,No,Private,67.9,Average,Pass
+STU1651,18,Male,28.8,100.0,80.5,6.8,100.0,2,3.0,Some College,Yes,Yes,Private,92.0,Excellent,Pass
+STU1652,19,Male,8.0,94.2,60.0,7.0,71.8,4,5.2,PhD,Yes,Yes,Public,65.5,Average,Pass
+STU1653,18,Female,13.0,90.1,94.1,7.6,100.0,2,2.9,Bachelor's,Yes,Yes,Public,94.2,Excellent,Pass
+STU1654,22,Male,4.6,63.9,48.7,4.4,64.8,0,5.6,Some College,No,No,Public,28.7,At Risk,Fail
+STU1655,21,Male,11.2,77.8,77.5,7.0,99.2,2,4.2,High School,Yes,Yes,Public,66.9,Average,Pass
+STU1656,22,Female,24.4,91.7,72.3,7.2,84.2,2,4.1,Bachelor's,Yes,Yes,Public,77.1,Good,Pass
+STU1657,19,Female,9.4,82.6,43.6,7.6,68.7,1,3.9,High School,Yes,No,Private,52.9,Average,Pass
+STU1658,21,Male,19.4,78.2,72.8,9.0,82.4,1,2.8,Bachelor's,Yes,No,Public,71.6,Good,Pass
+STU1659,17,Male,18.9,74.2,65.3,7.6,84.2,3,3.0,Bachelor's,Yes,No,Public,75.2,Good,Pass
+STU1660,18,Male,11.5,72.8,68.6,6.0,59.1,2,4.3,Some College,Yes,Yes,Private,62.4,Average,Pass
+STU1661,21,Male,5.0,71.0,43.4,4.7,58.2,2,6.3,Some College,Yes,Yes,Private,40.3,At Risk,Fail
+STU1662,15,Female,19.2,80.3,65.9,7.9,74.8,4,5.8,High School,Yes,Yes,Public,69.0,Average,Pass
+STU1663,20,Male,10.8,74.8,44.2,5.9,55.8,2,5.5,High School,No,No,Private,36.6,At Risk,Fail
+STU1664,15,Male,7.1,73.9,63.6,8.0,72.1,3,3.3,Some College,Yes,Yes,Public,57.8,Average,Pass
+STU1665,19,Female,21.4,88.4,73.9,8.7,62.1,4,1.1,Master's,Yes,No,Public,75.4,Good,Pass
+STU1666,18,Male,3.7,69.2,40.4,5.0,56.9,2,4.6,Some College,Yes,Yes,Public,36.5,At Risk,Fail
+STU1667,18,Male,3.4,72.0,43.3,7.4,62.7,2,3.7,Bachelor's,Yes,No,Private,50.7,Average,Pass
+STU1668,18,Male,2.9,86.4,75.4,8.7,83.0,2,2.7,Bachelor's,No,No,Public,69.2,Average,Pass
+STU1669,18,Female,14.3,80.8,65.1,8.2,69.2,1,5.0,High School,Yes,Yes,Public,63.9,Average,Pass
+STU1670,18,Female,1.1,62.9,30.0,4.2,50.0,2,6.6,High School,Yes,No,Public,16.3,At Risk,Fail
+STU1671,18,Male,18.6,80.2,93.4,6.3,78.0,2,6.2,Some College,No,No,Public,68.3,Average,Pass
+STU1672,19,Male,13.5,86.3,73.9,5.7,80.5,4,4.7,Bachelor's,Yes,Yes,Private,78.4,Good,Pass
+STU1673,21,Male,7.5,81.3,65.1,7.6,71.1,6,7.6,Some College,Yes,Yes,Public,68.5,Average,Pass
+STU1674,19,Male,5.4,79.0,50.8,7.3,58.0,4,6.4,Bachelor's,Yes,No,Public,55.5,Average,Pass
+STU1675,20,Female,20.6,91.4,57.2,4.2,88.4,3,5.0,Master's,Yes,Yes,Public,55.0,Average,Pass
+STU1676,21,Female,18.9,76.2,76.1,6.8,81.2,1,3.4,Bachelor's,Yes,Yes,Public,75.6,Good,Pass
+STU1677,22,Female,25.3,94.8,85.6,8.5,99.7,3,0.5,PhD,Yes,Yes,Public,92.4,Excellent,Pass
+STU1678,15,Female,20.7,81.1,75.6,7.4,99.0,1,3.2,Bachelor's,No,No,Public,74.8,Good,Pass
+STU1679,20,Female,15.6,85.8,68.0,7.3,80.3,5,3.8,Master's,Yes,Yes,Public,73.4,Good,Pass
+STU1680,16,Male,10.7,78.6,66.5,6.6,73.0,2,3.4,Master's,Yes,No,Public,64.9,Average,Pass
+STU1681,16,Female,19.2,79.0,67.2,6.0,80.8,3,2.0,Bachelor's,Yes,Yes,Private,71.2,Good,Pass
+STU1682,21,Female,10.7,77.3,80.8,7.2,74.7,1,4.2,Master's,Yes,Yes,Private,69.5,Average,Pass
+STU1683,15,Male,21.6,74.9,67.9,7.4,92.3,5,1.6,PhD,No,No,Public,80.7,Good,Pass
+STU1684,21,Female,3.9,51.6,81.9,7.7,61.9,3,2.4,Bachelor's,Yes,Yes,Public,68.0,Average,Pass
+STU1685,21,Female,6.8,76.2,82.7,7.8,68.0,3,3.0,Bachelor's,Yes,Yes,Public,70.6,Good,Pass
+STU1686,22,Male,1.8,95.5,76.5,7.1,71.3,2,4.3,Bachelor's,Yes,Yes,Public,67.4,Average,Pass
+STU1687,20,Female,17.3,100.0,86.4,8.5,80.2,3,2.1,Master's,Yes,No,Public,85.6,Excellent,Pass
+STU1688,21,Male,29.5,85.9,80.9,7.0,78.2,3,2.5,Some College,No,Yes,Private,89.8,Excellent,Pass
+STU1689,15,Male,11.1,78.3,72.3,5.3,68.9,2,5.5,Master's,Yes,Yes,Private,67.1,Average,Pass
+STU1690,22,Female,14.9,65.7,60.6,7.6,77.0,4,5.4,Master's,Yes,Yes,Public,69.4,Average,Pass
+STU1691,16,Male,26.9,73.2,54.5,7.3,79.9,1,3.0,PhD,Yes,Yes,Private,73.3,Good,Pass
+STU1692,17,Male,14.7,69.3,77.7,7.6,84.4,4,2.5,Some College,Yes,Yes,Public,73.9,Good,Pass
+STU1693,16,Male,15.3,87.3,86.7,5.8,92.3,2,2.5,Bachelor's,Yes,Yes,Public,84.5,Good,Pass
+STU1694,18,Male,1.0,60.4,42.1,8.7,57.0,4,7.2,Bachelor's,Yes,Yes,Public,44.3,At Risk,Fail
+STU1695,20,Male,9.7,76.0,45.7,7.8,82.8,1,6.2,PhD,Yes,Yes,Public,55.4,Average,Pass
+STU1696,17,Male,6.9,79.7,52.2,6.6,69.0,2,5.4,Master's,Yes,No,Private,59.4,Average,Pass
+STU1697,21,Male,1.0,58.6,30.0,5.6,52.6,2,8.0,Bachelor's,Yes,No,Public,32.2,At Risk,Fail
+STU1698,19,Female,13.7,73.1,64.9,8.1,66.8,3,7.6,Bachelor's,Yes,Yes,Public,54.9,Average,Pass
+STU1699,20,Male,14.2,64.5,41.2,5.6,77.4,2,4.3,High School,Yes,Yes,Public,47.4,At Risk,Fail
+STU1700,22,Male,5.0,68.5,66.6,9.7,73.0,1,6.5,PhD,Yes,Yes,Private,59.6,Average,Pass
+STU1701,18,Male,15.9,78.5,69.7,6.6,81.7,6,2.8,Some College,Yes,No,Public,65.5,Average,Pass
+STU1702,17,Female,10.5,84.1,49.9,9.0,79.8,2,5.9,Bachelor's,Yes,Yes,Public,52.7,Average,Pass
+STU1703,22,Female,11.5,69.5,57.4,6.7,59.5,4,6.2,Master's,Yes,Yes,Public,58.4,Average,Pass
+STU1704,19,Male,19.2,65.5,62.2,8.9,77.7,1,1.4,Some College,Yes,Yes,Private,70.3,Good,Pass
+STU1705,19,Male,32.4,89.4,85.0,6.5,91.1,2,1.9,High School,No,Yes,Public,83.6,Good,Pass
+STU1706,17,Female,6.7,62.7,43.7,6.9,63.5,4,3.3,High School,Yes,Yes,Public,57.7,Average,Pass
+STU1707,16,Female,7.3,86.5,49.2,7.8,74.0,4,2.4,Master's,Yes,Yes,Private,66.4,Average,Pass
+STU1708,16,Female,19.7,81.1,49.2,8.0,70.9,2,5.0,Bachelor's,No,No,Public,57.7,Average,Pass
+STU1709,16,Male,9.6,84.6,42.9,8.3,76.9,3,7.4,High School,Yes,No,Public,47.9,At Risk,Fail
+STU1710,16,Female,16.7,95.2,89.9,6.7,81.9,1,3.2,Bachelor's,Yes,No,Public,79.3,Good,Pass
+STU1711,20,Male,11.9,73.2,85.7,7.2,96.9,3,5.5,Some College,Yes,No,Public,76.7,Good,Pass
+STU1712,15,Female,5.1,87.6,74.2,8.7,85.7,1,5.7,Master's,Yes,Yes,Public,70.3,Good,Pass
+STU1713,20,Female,9.2,76.6,47.3,6.1,62.4,4,5.4,Some College,Yes,No,Public,53.2,Average,Pass
+STU1714,22,Female,13.1,81.8,63.0,7.8,66.7,2,4.2,High School,Yes,No,Public,65.4,Average,Pass
+STU1715,21,Male,19.0,82.1,72.1,6.8,85.1,4,4.0,High School,Yes,No,Public,77.6,Good,Pass
+STU1716,18,Male,7.7,60.0,48.3,7.1,59.7,2,6.1,Bachelor's,Yes,No,Public,49.9,At Risk,Fail
+STU1717,15,Male,1.0,72.1,51.8,6.9,55.4,2,6.9,Some College,Yes,Yes,Private,51.7,Average,Pass
+STU1718,21,Male,16.3,82.9,73.1,6.3,86.0,4,4.3,Bachelor's,No,Yes,Public,67.7,Average,Pass
+STU1719,15,Female,2.1,80.8,56.9,6.7,78.7,5,5.1,Some College,Yes,Yes,Public,56.9,Average,Pass
+STU1720,20,Male,2.9,79.7,50.3,7.1,72.3,2,5.0,Some College,Yes,Yes,Public,51.3,Average,Pass
+STU1721,20,Female,16.6,85.5,67.8,7.0,77.1,0,2.0,Some College,No,Yes,Private,72.0,Good,Pass
+STU1722,16,Female,18.7,93.4,68.6,9.1,90.6,3,4.5,Some College,Yes,Yes,Public,70.5,Good,Pass
+STU1723,20,Female,6.6,66.8,46.3,7.8,55.7,4,4.4,Master's,Yes,Yes,Public,53.4,Average,Pass
+STU1724,16,Female,1.0,73.8,45.8,7.1,64.8,2,6.4,High School,Yes,No,Public,36.0,At Risk,Fail
+STU1725,16,Male,8.0,85.1,57.5,6.0,72.6,3,6.1,PhD,Yes,No,Public,61.4,Average,Pass
+STU1726,21,Male,19.3,93.1,94.5,6.4,100.0,3,1.2,Some College,Yes,No,Private,92.7,Excellent,Pass
+STU1727,22,Male,20.1,84.7,67.4,9.4,80.6,1,3.1,High School,Yes,Yes,Private,74.9,Good,Pass
+STU1728,17,Male,21.2,95.0,82.8,6.1,80.3,2,6.6,Some College,Yes,No,Private,78.5,Good,Pass
+STU1729,22,Male,11.2,67.4,37.0,7.0,63.2,4,5.1,High School,Yes,No,Public,52.7,Average,Pass
+STU1730,22,Female,15.6,60.8,49.8,7.3,68.9,2,3.4,Master's,Yes,No,Public,62.6,Average,Pass
+STU1731,21,Female,14.6,88.8,71.0,6.8,69.0,2,5.0,Bachelor's,Yes,No,Public,71.0,Good,Pass
+STU1732,16,Female,20.7,79.8,84.9,6.0,64.0,0,3.0,Some College,Yes,Yes,Private,77.1,Good,Pass
+STU1733,17,Male,11.8,76.0,53.1,6.3,87.9,0,0.9,Bachelor's,Yes,Yes,Private,61.9,Average,Pass
+STU1734,20,Other,7.8,83.4,63.1,6.4,87.1,0,5.1,Bachelor's,Yes,No,Private,62.4,Average,Pass
+STU1735,22,Female,19.1,94.8,82.8,6.3,72.5,1,2.6,PhD,Yes,No,Public,79.4,Good,Pass
+STU1736,21,Male,7.6,69.3,60.2,8.7,77.1,3,4.5,PhD,Yes,Yes,Private,63.6,Average,Pass
+STU1737,18,Male,20.8,95.8,72.1,7.2,83.7,3,2.3,Bachelor's,Yes,Yes,Public,74.5,Good,Pass
+STU1738,16,Male,18.7,67.6,77.6,6.7,79.9,5,4.5,Master's,No,Yes,Private,68.9,Average,Pass
+STU1739,22,Male,10.7,64.0,50.7,6.9,61.7,2,5.9,Master's,Yes,Yes,Public,56.1,Average,Pass
+STU1740,17,Male,2.0,76.6,57.3,7.4,46.3,2,2.5,Bachelor's,Yes,No,Public,56.8,Average,Pass
+STU1741,17,Male,19.5,86.9,80.8,6.9,78.8,4,3.9,Bachelor's,Yes,No,Public,78.5,Good,Pass
+STU1742,22,Male,22.6,91.8,91.1,8.4,87.4,3,2.7,High School,Yes,Yes,Private,97.9,Excellent,Pass
+STU1743,19,Female,5.5,78.4,51.9,5.4,66.3,0,7.2,Bachelor's,Yes,Yes,Public,43.5,At Risk,Fail
+STU1744,17,Male,1.0,51.5,39.4,8.1,46.5,2,6.4,PhD,No,Yes,Public,37.7,At Risk,Fail
+STU1745,15,Female,16.8,82.4,64.9,7.1,84.1,3,5.2,High School,No,Yes,Public,70.0,Good,Pass
+STU1746,18,Male,18.7,89.4,64.8,7.2,83.8,2,2.3,Master's,Yes,Yes,Public,80.1,Good,Pass
+STU1747,22,Female,21.4,100.0,89.5,6.7,93.4,4,1.4,PhD,Yes,No,Private,93.8,Excellent,Pass
+STU1748,18,Female,16.3,75.5,67.8,5.8,82.8,2,3.7,High School,Yes,No,Public,68.7,Average,Pass
+STU1749,20,Female,19.7,74.8,55.7,5.1,71.6,0,4.0,Bachelor's,Yes,Yes,Public,58.4,Average,Pass
+STU1750,17,Female,7.2,66.0,61.4,6.0,72.5,1,6.9,Master's,Yes,No,Private,61.6,Average,Pass
+STU1751,21,Female,11.8,72.8,55.3,7.8,68.6,2,4.0,PhD,Yes,No,Public,67.4,Average,Pass
+STU1752,21,Female,4.2,87.5,70.2,5.9,65.0,2,2.7,High School,Yes,Yes,Public,57.4,Average,Pass
+STU1753,19,Female,8.5,72.6,50.8,5.1,64.0,6,3.9,Some College,No,No,Public,49.2,At Risk,Fail
+STU1754,21,Female,27.8,94.0,98.5,6.5,98.2,3,3.8,Bachelor's,Yes,No,Public,84.8,Good,Pass
+STU1755,19,Male,27.3,92.0,81.0,7.0,85.7,2,2.4,High School,Yes,No,Public,87.3,Excellent,Pass
+STU1756,18,Male,20.4,86.2,83.9,6.9,77.8,4,2.9,Some College,No,Yes,Public,78.2,Good,Pass
+STU1757,20,Male,13.8,69.4,58.0,6.8,68.0,1,6.6,High School,Yes,Yes,Public,61.7,Average,Pass
+STU1758,21,Female,22.0,78.2,82.0,8.5,78.5,1,2.1,High School,Yes,Yes,Private,78.4,Good,Pass
+STU1759,21,Female,22.7,84.4,73.8,8.7,72.5,2,0.5,Bachelor's,Yes,Yes,Private,71.6,Good,Pass
+STU1760,16,Male,21.0,81.9,54.8,9.5,88.4,3,2.6,Bachelor's,Yes,Yes,Private,81.6,Good,Pass
+STU1761,20,Female,28.0,85.6,88.7,5.5,84.3,6,3.4,Bachelor's,Yes,No,Public,83.3,Good,Pass
+STU1762,15,Female,16.5,87.6,71.8,6.2,92.5,5,3.3,Master's,Yes,Yes,Public,74.1,Good,Pass
+STU1763,19,Male,11.5,89.2,81.3,8.1,85.3,3,1.3,Some College,Yes,Yes,Private,84.0,Good,Pass
+STU1764,19,Male,20.5,82.0,79.2,6.7,85.1,0,5.1,Some College,Yes,No,Private,82.0,Good,Pass
+STU1765,17,Female,19.5,82.7,62.2,8.2,78.8,0,4.1,High School,Yes,Yes,Public,66.7,Average,Pass
+STU1766,22,Male,12.3,83.1,38.6,7.0,41.4,0,6.4,High School,Yes,Yes,Public,46.5,At Risk,Fail
+STU1767,22,Female,20.6,98.7,73.1,8.9,72.4,1,4.7,Some College,Yes,No,Public,73.4,Good,Pass
+STU1768,15,Male,20.4,67.8,57.3,8.2,68.7,3,2.8,High School,Yes,Yes,Public,61.4,Average,Pass
+STU1769,16,Female,10.3,62.8,61.5,8.1,64.9,2,5.8,High School,Yes,Yes,Public,54.4,Average,Pass
+STU1770,16,Female,23.8,86.8,82.0,7.0,79.8,4,4.0,High School,Yes,No,Public,85.4,Excellent,Pass
+STU1771,22,Male,16.3,100.0,93.9,7.3,95.6,5,4.3,Bachelor's,Yes,Yes,Private,89.8,Excellent,Pass
+STU1772,19,Female,22.5,89.4,84.3,7.0,82.3,4,4.0,Bachelor's,Yes,Yes,Public,79.9,Good,Pass
+STU1773,20,Male,12.7,85.1,71.4,5.4,81.8,2,4.7,PhD,Yes,Yes,Public,66.2,Average,Pass
+STU1774,21,Female,22.0,100.0,76.6,9.1,92.4,3,0.5,Master's,Yes,No,Public,87.1,Excellent,Pass
+STU1775,21,Male,14.3,81.0,68.3,8.0,82.7,3,4.2,Bachelor's,Yes,Yes,Private,66.1,Average,Pass
+STU1776,15,Male,17.3,88.4,79.5,6.7,88.2,1,2.6,High School,Yes,No,Private,78.2,Good,Pass
+STU1777,16,Male,7.8,75.9,54.0,8.4,69.7,4,7.0,Bachelor's,Yes,Yes,Public,67.0,Average,Pass
+STU1778,18,Male,20.6,79.7,75.2,6.5,86.8,4,5.5,High School,Yes,No,Public,79.7,Good,Pass
+STU1779,17,Female,1.2,90.0,67.1,5.0,76.5,3,2.8,Some College,Yes,Yes,Public,58.1,Average,Pass
+STU1780,20,Male,8.1,63.1,53.5,8.0,83.2,2,5.3,Some College,Yes,Yes,Private,63.8,Average,Pass
+STU1781,16,Female,19.5,91.3,81.8,5.6,69.3,4,4.6,Some College,Yes,Yes,Public,78.6,Good,Pass
+STU1782,17,Male,22.6,75.6,76.6,6.9,71.4,2,5.6,Some College,Yes,No,Private,71.7,Good,Pass
+STU1783,16,Male,26.9,92.5,85.6,7.7,100.0,3,0.5,Bachelor's,Yes,Yes,Public,93.4,Excellent,Pass
+STU1784,16,Male,26.7,79.9,77.4,7.7,90.5,3,0.5,Master's,Yes,Yes,Public,90.9,Excellent,Pass
+STU1785,16,Male,14.9,73.7,59.5,8.1,79.4,0,4.2,Bachelor's,No,Yes,Public,56.7,Average,Pass
+STU1786,16,Male,15.3,79.7,67.0,7.8,84.1,1,0.5,Bachelor's,Yes,Yes,Public,74.8,Good,Pass
+STU1787,19,Female,16.8,61.9,69.4,7.7,58.3,2,4.4,Bachelor's,No,No,Public,62.3,Average,Pass
+STU1788,18,Male,12.9,77.4,72.0,6.2,86.4,3,5.2,High School,Yes,Yes,Public,67.4,Average,Pass
+STU1789,18,Male,4.6,67.7,61.8,7.2,63.3,2,7.0,Bachelor's,Yes,Yes,Private,56.2,Average,Pass
+STU1790,18,Female,10.7,86.0,53.9,5.3,85.9,1,3.4,Bachelor's,Yes,Yes,Public,60.7,Average,Pass
+STU1791,20,Male,4.8,78.0,67.4,8.7,54.5,2,5.1,Some College,Yes,Yes,Private,60.6,Average,Pass
+STU1792,21,Female,10.0,64.7,52.0,5.2,64.7,2,6.3,Some College,Yes,Yes,Public,52.0,Average,Pass
+STU1793,19,Female,16.7,81.7,62.0,6.8,77.5,2,2.0,PhD,Yes,Yes,Public,74.0,Good,Pass
+STU1794,20,Female,14.3,82.4,82.8,5.7,85.1,4,5.2,Bachelor's,Yes,Yes,Private,74.4,Good,Pass
+STU1795,20,Female,2.0,77.7,61.1,5.9,62.7,2,6.2,Bachelor's,Yes,No,Private,48.3,At Risk,Fail
+STU1796,20,Male,15.8,73.4,67.2,7.1,77.3,9,3.4,Bachelor's,No,Yes,Public,69.6,Average,Pass
+STU1797,16,Male,22.9,83.7,83.2,6.7,78.5,1,3.5,Some College,Yes,No,Private,79.4,Good,Pass
+STU1798,22,Male,14.1,81.0,84.4,8.6,86.1,4,3.0,Bachelor's,Yes,Yes,Public,77.3,Good,Pass
+STU1799,16,Male,13.2,77.9,90.0,7.6,84.3,4,4.4,Some College,Yes,Yes,Public,82.3,Good,Pass
+STU1800,18,Female,18.8,83.8,73.3,6.6,81.6,2,3.6,Some College,Yes,Yes,Public,75.3,Good,Pass
+STU1801,20,Female,3.0,75.4,44.5,6.8,75.8,4,5.3,Bachelor's,No,Yes,Public,53.4,Average,Pass
+STU1802,18,Female,11.0,82.1,73.7,8.3,68.6,0,4.3,High School,Yes,No,Public,62.3,Average,Pass
+STU1803,16,Male,23.6,92.3,79.7,8.2,72.6,3,2.5,Master's,No,No,Public,75.2,Good,Pass
+STU1804,22,Female,23.7,100.0,65.1,5.9,84.6,1,4.1,Some College,Yes,No,Private,77.1,Good,Pass
+STU1805,15,Male,24.2,91.4,69.7,6.6,100.0,5,1.7,Bachelor's,Yes,No,Private,83.9,Good,Pass
+STU1806,16,Male,23.1,88.3,82.3,7.9,100.0,5,4.4,Bachelor's,Yes,Yes,Private,86.7,Excellent,Pass
+STU1807,22,Male,24.1,69.5,62.0,7.5,51.4,2,5.2,Bachelor's,Yes,Yes,Private,69.4,Average,Pass
+STU1808,20,Male,1.0,76.0,56.1,5.6,65.4,0,4.2,Bachelor's,Yes,No,Public,48.9,At Risk,Fail
+STU1809,15,Female,10.1,79.2,69.7,7.9,80.8,2,4.8,PhD,Yes,Yes,Public,65.4,Average,Pass
+STU1810,21,Male,19.2,88.1,62.9,6.1,78.9,3,2.9,Bachelor's,No,Yes,Public,73.2,Good,Pass
+STU1811,22,Male,11.3,70.2,53.3,8.6,69.8,4,2.1,Bachelor's,Yes,No,Public,60.6,Average,Pass
+STU1812,15,Male,16.9,78.9,63.6,7.6,69.4,3,3.9,Bachelor's,Yes,No,Public,74.7,Good,Pass
+STU1813,18,Male,15.1,84.8,63.6,5.8,84.1,2,3.9,High School,Yes,No,Public,59.0,Average,Pass
+STU1814,18,Male,12.0,77.8,62.1,6.4,63.3,2,5.4,Some College,No,Yes,Public,57.8,Average,Pass
+STU1815,16,Other,9.4,70.2,46.6,6.3,78.3,0,5.0,Some College,Yes,No,Public,50.8,Average,Pass
+STU1816,16,Female,13.1,93.2,66.9,7.3,81.6,7,5.2,Some College,Yes,Yes,Public,65.8,Average,Pass
+STU1817,16,Male,9.3,94.0,68.6,6.8,68.7,3,3.1,Some College,Yes,Yes,Public,71.5,Good,Pass
+STU1818,16,Male,16.6,74.2,74.3,5.8,86.4,4,3.4,Some College,Yes,Yes,Public,64.2,Average,Pass
+STU1819,18,Female,11.7,89.1,61.4,5.6,69.3,2,6.3,Bachelor's,Yes,No,Private,59.2,Average,Pass
+STU1820,18,Male,12.7,48.3,42.9,7.5,56.7,4,2.4,High School,Yes,No,Public,56.0,Average,Pass
+STU1821,16,Female,14.6,82.3,61.1,7.3,68.6,4,4.0,Master's,Yes,No,Private,67.7,Average,Pass
+STU1822,17,Male,26.8,78.3,86.4,7.5,100.0,4,1.4,Some College,Yes,Yes,Private,85.5,Excellent,Pass
+STU1823,16,Female,2.5,66.9,57.6,7.2,58.9,2,5.0,Bachelor's,Yes,Yes,Public,55.5,Average,Pass
+STU1824,21,Female,1.0,52.5,38.9,6.0,36.7,0,5.5,High School,Yes,Yes,Public,29.9,At Risk,Fail
+STU1825,16,Male,4.3,63.4,49.3,6.9,52.7,0,6.7,Some College,Yes,No,Public,41.9,At Risk,Fail
+STU1826,22,Female,28.1,88.0,80.6,10.0,81.9,2,4.5,High School,Yes,Yes,Public,80.1,Good,Pass
+STU1827,19,Female,20.2,66.4,68.3,8.5,80.5,3,2.3,Bachelor's,Yes,Yes,Public,68.8,Average,Pass
+STU1828,21,Female,10.7,77.1,49.3,6.7,92.3,1,3.5,Some College,Yes,No,Private,59.8,Average,Pass
+STU1829,20,Male,22.4,87.2,80.7,6.7,99.6,4,3.1,PhD,No,Yes,Private,87.4,Excellent,Pass
+STU1830,17,Male,3.6,70.9,57.4,4.0,52.5,2,7.7,Some College,Yes,No,Public,29.8,At Risk,Fail
+STU1831,19,Male,9.5,87.8,57.9,8.4,75.1,2,7.4,Bachelor's,Yes,Yes,Public,67.8,Average,Pass
+STU1832,17,Female,28.7,84.9,82.7,8.3,100.0,7,3.8,Some College,Yes,No,Public,86.2,Excellent,Pass
+STU1833,15,Male,7.3,67.6,52.0,6.2,61.7,0,3.7,Bachelor's,Yes,Yes,Private,57.8,Average,Pass
+STU1834,17,Female,11.6,90.2,62.9,5.4,70.3,2,4.4,Some College,Yes,Yes,Public,64.3,Average,Pass
+STU1835,17,Male,10.2,80.3,59.9,5.6,67.0,0,5.1,Some College,Yes,Yes,Public,55.0,Average,Pass
+STU1836,16,Female,14.8,66.1,67.4,7.4,56.9,3,4.3,High School,Yes,Yes,Private,63.0,Average,Pass
+STU1837,15,Female,8.7,76.1,63.4,6.9,69.7,2,5.2,High School,Yes,No,Public,58.5,Average,Pass
+STU1838,22,Female,13.2,91.3,93.1,8.2,90.0,3,0.5,High School,Yes,Yes,Public,86.0,Excellent,Pass
+STU1839,19,Male,25.1,92.3,84.2,7.6,100.0,2,3.3,PhD,No,Yes,Public,81.4,Good,Pass
+STU1840,18,Male,2.4,64.5,59.1,8.1,68.1,0,3.8,Some College,Yes,No,Public,47.2,At Risk,Fail
+STU1841,22,Female,22.5,91.8,79.6,7.9,86.6,6,2.3,High School,Yes,Yes,Public,89.7,Excellent,Pass
+STU1842,16,Male,19.9,92.4,49.1,8.1,67.3,0,6.3,PhD,Yes,No,Public,60.0,Average,Pass
+STU1843,18,Male,25.9,92.9,87.0,5.0,96.5,4,0.8,High School,Yes,No,Public,80.9,Good,Pass
+STU1844,21,Female,18.5,79.4,84.5,5.7,76.4,4,4.7,Some College,Yes,Yes,Private,74.4,Good,Pass
+STU1845,20,Male,17.7,83.2,71.7,6.7,74.4,4,5.2,Bachelor's,Yes,No,Public,70.6,Good,Pass
+STU1846,18,Male,27.5,100.0,76.4,8.4,80.2,1,4.1,Master's,Yes,Yes,Private,89.3,Excellent,Pass
+STU1847,17,Female,27.7,100.0,95.5,9.9,100.0,1,0.5,Bachelor's,Yes,Yes,Public,89.2,Excellent,Pass
+STU1848,15,Male,20.3,97.0,72.6,7.1,98.0,1,5.4,Some College,Yes,Yes,Private,77.1,Good,Pass
+STU1849,15,Female,8.2,70.2,67.9,6.3,62.8,6,4.5,PhD,No,No,Public,59.5,Average,Pass
+STU1850,16,Male,23.6,87.2,95.3,5.0,87.5,1,2.6,High School,Yes,No,Private,77.0,Good,Pass
+STU1851,21,Female,11.8,78.0,76.3,8.0,80.4,2,4.1,PhD,Yes,Yes,Public,71.5,Good,Pass
+STU1852,20,Male,19.7,70.6,68.5,6.4,64.9,4,4.1,Master's,Yes,No,Public,66.8,Average,Pass
+STU1853,18,Female,16.2,87.1,75.9,10.0,86.2,1,1.7,Master's,No,Yes,Public,76.8,Good,Pass
+STU1854,21,Male,20.9,88.4,68.3,6.3,78.3,5,4.4,Some College,Yes,No,Public,74.9,Good,Pass
+STU1855,16,Male,18.3,77.0,61.8,9.6,69.0,2,3.1,High School,Yes,No,Private,63.1,Average,Pass
+STU1856,16,Female,13.9,81.1,52.4,8.0,78.4,5,5.2,Bachelor's,Yes,No,Private,69.8,Average,Pass
+STU1857,18,Male,18.4,89.5,58.8,6.0,81.8,1,4.6,Bachelor's,Yes,No,Private,61.0,Average,Pass
+STU1858,22,Other,17.5,78.0,70.9,7.5,84.4,2,6.2,Bachelor's,Yes,No,Public,75.1,Good,Pass
+STU1859,19,Male,5.6,73.3,42.9,7.6,49.3,4,5.6,Master's,No,Yes,Private,54.3,Average,Pass
+STU1860,21,Female,16.5,87.2,59.0,7.0,84.2,2,2.4,Bachelor's,Yes,No,Private,80.4,Good,Pass
+STU1861,16,Male,5.5,71.3,55.3,7.9,76.8,4,3.0,Some College,Yes,No,Public,63.3,Average,Pass
+STU1862,21,Female,4.9,52.7,47.8,7.7,74.5,2,8.7,Some College,Yes,No,Public,46.4,At Risk,Fail
+STU1863,15,Female,5.6,77.5,54.2,7.8,85.4,5,5.2,High School,Yes,Yes,Public,64.8,Average,Pass
+STU1864,16,Male,18.5,84.7,63.4,7.1,69.6,0,3.1,High School,No,No,Public,60.1,Average,Pass
+STU1865,19,Male,4.5,89.1,55.7,5.6,75.6,2,7.3,High School,Yes,Yes,Public,49.4,At Risk,Fail
+STU1866,15,Male,17.3,92.6,68.9,7.2,82.9,3,5.4,Master's,Yes,Yes,Private,76.2,Good,Pass
+STU1867,21,Female,10.1,78.6,60.7,7.0,66.6,2,3.4,Bachelor's,Yes,Yes,Public,69.1,Average,Pass
+STU1868,21,Male,15.9,67.9,43.6,4.9,65.2,0,3.5,Bachelor's,Yes,Yes,Public,46.2,At Risk,Fail
+STU1869,19,Male,2.4,75.0,41.0,7.2,57.8,3,4.5,Some College,Yes,No,Public,42.8,At Risk,Fail
+STU1870,17,Female,13.3,90.4,65.5,7.0,75.7,1,2.7,Bachelor's,Yes,Yes,Private,73.3,Good,Pass
+STU1871,15,Male,17.7,76.3,69.8,5.7,84.1,3,3.8,Master's,Yes,No,Private,73.8,Good,Pass
+STU1872,19,Female,9.0,80.2,59.3,6.5,69.9,2,6.1,Master's,Yes,No,Private,58.1,Average,Pass
+STU1873,19,Female,24.2,93.0,68.5,6.9,88.7,0,1.6,Bachelor's,Yes,Yes,Public,80.7,Good,Pass
+STU1874,21,Male,10.4,83.7,57.9,9.3,79.7,3,4.6,Master's,Yes,No,Public,68.6,Average,Pass
+STU1875,19,Other,1.0,62.3,46.1,7.0,59.6,0,7.6,Bachelor's,Yes,Yes,Public,45.4,At Risk,Fail
+STU1876,16,Female,7.7,56.5,41.2,7.9,58.9,2,6.5,Bachelor's,Yes,No,Public,47.6,At Risk,Fail
+STU1877,15,Female,11.4,95.1,80.6,7.0,77.4,1,4.1,Master's,Yes,No,Public,74.2,Good,Pass
+STU1878,21,Female,4.4,84.2,60.6,4.9,76.2,0,3.4,Some College,No,Yes,Private,57.2,Average,Pass
+STU1879,16,Male,12.7,82.8,64.4,7.9,89.5,2,5.5,Some College,Yes,No,Private,68.3,Average,Pass
+STU1880,22,Female,19.8,77.5,89.2,6.3,77.2,4,2.5,Some College,No,Yes,Public,80.1,Good,Pass
+STU1881,15,Male,9.1,83.2,66.5,6.8,79.7,0,4.3,Bachelor's,Yes,Yes,Private,74.5,Good,Pass
+STU1882,20,Other,30.1,90.4,81.2,6.1,88.0,3,3.4,Bachelor's,Yes,No,Public,85.4,Excellent,Pass
+STU1883,22,Female,4.2,74.8,60.5,7.0,64.2,2,6.8,Bachelor's,Yes,Yes,Public,51.2,Average,Pass
+STU1884,18,Male,8.3,76.9,60.6,8.1,62.4,2,4.4,Some College,Yes,No,Public,54.3,Average,Pass
+STU1885,15,Male,2.5,65.4,57.3,8.0,65.9,0,4.5,High School,Yes,Yes,Public,49.4,At Risk,Fail
+STU1886,22,Male,15.7,71.7,70.9,9.0,74.1,2,2.1,Master's,Yes,Yes,Public,74.3,Good,Pass
+STU1887,16,Female,19.8,92.3,80.0,9.3,89.1,3,3.7,Some College,Yes,No,Public,79.5,Good,Pass
+STU1888,19,Female,4.6,63.4,56.0,4.7,64.0,3,4.0,Master's,Yes,Yes,Public,56.4,Average,Pass
+STU1889,22,Female,14.6,57.1,42.8,5.2,51.0,2,5.2,High School,Yes,No,Public,44.0,At Risk,Fail
+STU1890,20,Male,2.8,62.4,67.4,4.7,62.7,4,4.6,Bachelor's,Yes,Yes,Public,48.1,At Risk,Fail
+STU1891,15,Male,7.3,77.9,68.8,7.7,67.4,4,5.7,Bachelor's,Yes,No,Private,60.7,Average,Pass
+STU1892,21,Female,15.8,92.1,63.0,6.2,58.9,1,3.1,Master's,Yes,No,Private,72.3,Good,Pass
+STU1893,16,Female,20.6,62.0,69.8,6.5,74.3,2,3.1,High School,No,Yes,Public,64.0,Average,Pass
+STU1894,20,Male,19.6,99.5,58.1,6.9,81.6,0,5.5,Master's,No,Yes,Public,60.7,Average,Pass
+STU1895,19,Female,6.6,76.5,60.3,7.5,65.9,2,4.2,Bachelor's,Yes,Yes,Public,60.9,Average,Pass
+STU1896,17,Female,20.5,92.7,86.0,5.6,94.3,1,4.6,Bachelor's,Yes,No,Public,73.5,Good,Pass
+STU1897,18,Male,1.5,63.9,73.0,5.5,57.3,4,4.3,Bachelor's,Yes,Yes,Public,52.1,Average,Pass
+STU1898,15,Female,13.8,81.6,49.6,6.9,77.2,4,5.0,High School,Yes,Yes,Public,61.2,Average,Pass
+STU1899,22,Female,8.6,85.4,66.4,8.6,81.7,3,4.0,Bachelor's,No,No,Public,60.4,Average,Pass
+STU1900,16,Female,2.2,67.5,70.6,6.8,43.7,2,7.6,Some College,Yes,Yes,Private,49.8,At Risk,Fail
+STU1901,17,Female,16.0,68.8,71.0,6.3,79.6,5,5.7,Some College,Yes,Yes,Public,65.0,Average,Pass
+STU1902,19,Male,16.7,82.5,84.4,4.7,75.1,4,5.8,Bachelor's,Yes,Yes,Private,66.9,Average,Pass
+STU1903,20,Male,12.0,86.5,66.4,8.2,72.5,2,3.4,Bachelor's,Yes,Yes,Public,65.9,Average,Pass
+STU1904,19,Male,29.6,92.6,85.0,6.6,87.8,5,1.3,High School,No,No,Public,80.1,Good,Pass
+STU1905,19,Female,14.2,85.1,56.6,5.7,71.2,3,5.9,High School,Yes,No,Private,55.4,Average,Pass
+STU1906,19,Male,27.8,100.0,96.6,5.5,95.3,1,4.3,High School,Yes,No,Public,85.2,Excellent,Pass
+STU1907,21,Female,6.9,74.0,76.5,5.4,59.8,3,6.1,High School,Yes,No,Public,56.3,Average,Pass
+STU1908,18,Male,15.5,82.9,42.8,5.7,75.4,4,5.4,Bachelor's,No,Yes,Private,60.1,Average,Pass
+STU1909,21,Female,10.5,82.0,63.4,6.8,76.0,2,5.2,High School,Yes,Yes,Public,69.8,Average,Pass
+STU1910,21,Male,16.7,72.2,63.4,5.5,60.2,2,6.2,Master's,Yes,No,Public,60.7,Average,Pass
+STU1911,22,Female,19.8,75.4,56.9,7.2,60.8,3,5.1,High School,No,No,Public,59.4,Average,Pass
+STU1912,22,Female,18.5,84.9,65.5,6.9,87.1,3,4.1,High School,Yes,No,Public,73.1,Good,Pass
+STU1913,21,Male,21.8,64.7,81.4,9.8,69.3,1,3.8,Master's,No,Yes,Public,69.6,Average,Pass
+STU1914,16,Female,1.0,74.2,70.0,5.0,71.2,4,3.6,Some College,Yes,No,Public,52.0,Average,Pass
+STU1915,21,Female,18.2,78.5,72.1,7.5,81.1,2,2.3,Some College,Yes,No,Private,74.9,Good,Pass
+STU1916,20,Male,25.3,100.0,80.2,7.5,86.9,5,2.1,PhD,Yes,No,Public,84.6,Good,Pass
+STU1917,17,Male,25.9,100.0,69.6,6.2,85.1,7,0.6,PhD,Yes,No,Public,86.8,Excellent,Pass
+STU1918,20,Female,10.9,92.3,63.1,7.3,79.1,2,3.9,Bachelor's,Yes,Yes,Public,69.1,Average,Pass
+STU1919,17,Male,19.7,90.7,81.5,8.3,91.1,3,2.9,High School,Yes,Yes,Private,88.4,Excellent,Pass
+STU1920,19,Male,1.0,56.9,46.5,6.8,57.5,2,7.0,Bachelor's,Yes,Yes,Private,46.6,At Risk,Fail
+STU1921,21,Male,14.3,73.0,53.5,8.6,66.8,2,6.3,PhD,Yes,Yes,Public,58.4,Average,Pass
+STU1922,16,Male,1.0,89.2,50.1,4.4,70.0,2,6.9,PhD,Yes,No,Public,45.5,At Risk,Fail
+STU1923,17,Male,20.0,76.5,57.1,6.2,83.9,3,6.1,High School,Yes,Yes,Private,54.9,Average,Pass
+STU1924,21,Male,16.7,57.3,64.3,8.7,55.1,4,3.6,Some College,Yes,Yes,Private,72.0,Good,Pass
+STU1925,18,Male,10.9,87.8,45.6,8.1,76.7,1,2.3,Some College,No,Yes,Private,54.5,Average,Pass
+STU1926,22,Male,26.3,100.0,76.2,8.1,90.2,3,3.9,High School,No,No,Public,79.3,Good,Pass
+STU1927,15,Female,12.1,92.8,46.5,8.5,69.7,2,6.4,Bachelor's,Yes,Yes,Public,60.9,Average,Pass
+STU1928,20,Female,17.3,92.8,74.3,5.0,84.8,2,6.1,Some College,Yes,Yes,Public,70.8,Good,Pass
+STU1929,21,Female,7.3,88.6,46.4,8.0,72.2,1,5.1,Some College,Yes,No,Public,53.9,Average,Pass
+STU1930,22,Male,17.4,82.1,67.1,8.3,68.8,2,1.2,High School,Yes,Yes,Private,63.5,Average,Pass
+STU1931,16,Female,6.2,64.4,81.6,6.3,84.0,2,4.7,Bachelor's,Yes,Yes,Public,65.2,Average,Pass
+STU1932,22,Male,7.5,85.0,86.6,10.0,88.7,6,4.6,High School,Yes,Yes,Public,71.0,Good,Pass
+STU1933,18,Male,19.5,95.9,61.1,7.6,75.7,4,5.0,Some College,Yes,No,Private,64.4,Average,Pass
+STU1934,17,Other,21.6,93.9,86.1,4.9,83.1,4,4.8,High School,Yes,No,Private,74.5,Good,Pass
+STU1935,17,Female,16.9,82.2,59.9,7.6,84.5,2,5.2,PhD,Yes,No,Public,65.1,Average,Pass
+STU1936,20,Male,13.9,78.3,60.9,6.4,79.7,4,2.8,High School,Yes,Yes,Private,70.7,Good,Pass
+STU1937,20,Male,17.1,63.2,52.8,8.2,74.7,4,3.7,Bachelor's,Yes,No,Public,62.4,Average,Pass
+STU1938,18,Female,14.3,95.0,76.7,7.7,83.4,3,5.1,High School,Yes,No,Public,80.8,Good,Pass
+STU1939,15,Male,20.0,100.0,81.6,6.6,91.1,2,2.2,High School,Yes,Yes,Public,80.7,Good,Pass
+STU1940,22,Female,19.4,88.3,68.3,9.0,78.4,3,5.6,High School,Yes,Yes,Private,73.0,Good,Pass
+STU1941,16,Male,19.9,85.1,74.9,8.2,83.3,1,1.5,High School,Yes,Yes,Private,76.7,Good,Pass
+STU1942,15,Male,21.4,80.7,54.0,6.3,75.4,4,4.2,High School,Yes,No,Public,57.7,Average,Pass
+STU1943,19,Female,18.7,90.3,64.0,7.0,92.9,3,4.2,Bachelor's,Yes,Yes,Public,74.1,Good,Pass
+STU1944,18,Female,23.8,100.0,70.8,7.9,94.4,4,2.8,Bachelor's,Yes,Yes,Public,87.0,Excellent,Pass
+STU1945,19,Female,6.7,71.2,69.8,6.7,71.7,1,2.6,High School,Yes,No,Public,63.4,Average,Pass
+STU1946,22,Female,3.6,81.7,60.3,6.6,80.0,2,1.5,Some College,Yes,No,Private,60.3,Average,Pass
+STU1947,15,Male,15.4,88.2,68.2,7.2,98.1,3,3.1,Bachelor's,Yes,No,Public,70.3,Good,Pass
+STU1948,17,Female,1.0,60.3,33.6,5.3,45.3,2,6.1,High School,Yes,No,Private,32.3,At Risk,Fail
+STU1949,19,Female,18.8,97.4,70.2,4.6,87.5,3,5.5,Some College,Yes,Yes,Public,67.5,Average,Pass
+STU1950,21,Male,1.0,66.3,32.8,6.6,38.3,0,6.3,High School,No,No,Public,30.4,At Risk,Fail
+STU1951,19,Male,7.8,64.5,49.3,4.5,59.2,0,6.4,High School,Yes,Yes,Public,37.1,At Risk,Fail
+STU1952,18,Male,10.4,90.2,68.0,6.0,71.4,2,1.9,Some College,Yes,Yes,Private,62.2,Average,Pass
+STU1953,19,Male,16.4,85.7,74.8,5.2,82.1,2,4.5,PhD,No,No,Public,67.6,Average,Pass
+STU1954,22,Female,1.5,66.1,61.6,5.0,64.2,2,2.0,PhD,Yes,Yes,Public,50.8,Average,Pass
+STU1955,18,Male,12.2,77.1,53.2,7.4,83.4,2,7.9,PhD,Yes,Yes,Public,66.8,Average,Pass
+STU1956,22,Female,12.1,98.0,79.8,7.1,78.9,1,2.8,Some College,Yes,No,Private,76.7,Good,Pass
+STU1957,21,Male,13.2,78.6,72.0,6.7,70.1,3,0.6,High School,Yes,Yes,Private,70.8,Good,Pass
+STU1958,17,Other,18.6,93.0,79.1,6.0,100.0,1,1.1,Some College,Yes,Yes,Private,82.1,Good,Pass
+STU1959,16,Male,12.1,77.3,83.1,6.3,74.5,2,2.9,High School,No,No,Public,64.1,Average,Pass
+STU1960,21,Male,20.4,80.8,57.6,7.6,79.4,6,2.9,High School,No,No,Private,66.0,Average,Pass
+STU1961,16,Male,23.5,88.0,79.7,7.4,86.6,3,2.2,High School,Yes,No,Public,79.9,Good,Pass
+STU1962,17,Female,6.8,84.6,58.3,8.1,71.8,4,3.1,Some College,Yes,Yes,Private,62.2,Average,Pass
+STU1963,16,Male,5.6,75.8,76.3,8.0,53.3,2,3.9,Some College,Yes,No,Public,61.2,Average,Pass
+STU1964,19,Male,6.2,87.9,60.1,6.8,72.5,2,2.6,High School,Yes,No,Public,68.4,Average,Pass
+STU1965,17,Other,5.7,73.8,60.9,5.0,68.0,3,5.4,Bachelor's,Yes,Yes,Private,57.8,Average,Pass
+STU1966,20,Male,7.5,64.8,48.1,6.0,62.7,0,7.2,Some College,Yes,Yes,Private,48.2,At Risk,Fail
+STU1967,22,Female,15.4,91.3,64.2,6.9,70.6,1,4.1,Master's,Yes,Yes,Public,75.7,Good,Pass
+STU1968,21,Male,12.3,73.4,55.1,6.1,65.4,1,4.8,Some College,Yes,Yes,Public,53.2,Average,Pass
+STU1969,22,Female,21.7,89.1,74.4,6.1,83.4,1,1.7,Bachelor's,Yes,Yes,Private,87.7,Excellent,Pass
+STU1970,15,Female,14.1,79.9,32.8,7.2,76.8,4,4.3,High School,Yes,No,Private,54.6,Average,Pass
+STU1971,18,Female,11.2,87.7,63.6,9.8,71.7,2,4.8,Bachelor's,Yes,No,Private,71.1,Good,Pass
+STU1972,16,Male,8.3,89.5,65.1,6.5,69.6,1,4.0,High School,No,Yes,Public,66.3,Average,Pass
+STU1973,22,Female,13.0,91.8,78.2,7.1,81.6,2,4.6,High School,Yes,No,Public,65.2,Average,Pass
+STU1974,20,Female,10.9,86.5,84.9,5.7,91.5,1,4.1,Bachelor's,Yes,Yes,Private,80.5,Good,Pass
+STU1975,17,Female,4.7,65.5,53.7,8.3,66.2,2,3.6,Some College,Yes,Yes,Private,55.1,Average,Pass
+STU1976,19,Male,9.0,87.5,62.8,7.9,64.2,0,6.9,High School,Yes,No,Private,56.5,Average,Pass
+STU1977,19,Male,19.2,97.2,67.1,8.2,88.9,7,2.9,Master's,No,Yes,Public,80.9,Good,Pass
+STU1978,18,Female,26.6,73.8,69.0,8.6,56.6,1,7.0,High School,No,No,Public,56.0,Average,Pass
+STU1979,18,Female,1.0,80.3,45.7,6.3,63.1,0,6.1,Bachelor's,Yes,Yes,Public,46.4,At Risk,Fail
+STU1980,15,Male,15.7,80.5,59.4,6.8,77.9,1,6.7,Bachelor's,Yes,Yes,Private,61.4,Average,Pass
+STU1981,18,Female,9.6,96.2,69.1,9.2,76.9,2,5.5,Some College,Yes,Yes,Public,67.2,Average,Pass
+STU1982,17,Male,4.2,79.8,63.2,7.5,57.4,2,5.9,Some College,Yes,Yes,Private,63.0,Average,Pass
+STU1983,21,Female,13.5,75.6,70.1,4.6,75.0,6,2.9,High School,Yes,No,Private,64.0,Average,Pass
+STU1984,21,Male,21.9,91.9,87.9,7.8,93.0,3,2.5,Bachelor's,Yes,No,Private,86.9,Excellent,Pass
+STU1985,21,Female,13.8,90.4,62.8,6.5,90.3,5,4.6,High School,Yes,Yes,Public,71.9,Good,Pass
+STU1986,15,Male,16.4,100.0,82.6,8.3,79.1,1,3.8,High School,Yes,Yes,Private,73.9,Good,Pass
+STU1987,21,Female,4.6,63.1,45.1,7.3,57.3,2,4.6,Some College,Yes,No,Public,44.0,At Risk,Fail
+STU1988,18,Male,9.0,95.3,71.6,5.2,78.9,2,5.1,Master's,Yes,No,Public,62.3,Average,Pass
+STU1989,18,Other,9.3,78.6,64.9,7.3,79.9,3,4.5,Master's,Yes,Yes,Public,70.7,Good,Pass
+STU1990,22,Male,9.7,67.0,67.2,7.2,71.2,2,5.9,PhD,Yes,Yes,Public,65.5,Average,Pass
+STU1991,21,Female,18.9,87.4,77.5,7.7,86.7,5,2.0,Bachelor's,Yes,Yes,Private,86.2,Excellent,Pass
+STU1992,15,Female,24.4,93.6,74.5,8.1,96.6,3,4.3,Bachelor's,Yes,Yes,Private,84.0,Good,Pass
+STU1993,17,Male,22.2,87.8,93.2,9.2,89.9,2,3.3,Bachelor's,Yes,Yes,Public,82.2,Good,Pass
+STU1994,20,Male,19.6,94.7,96.3,7.8,100.0,1,4.8,Master's,Yes,Yes,Private,95.7,Excellent,Pass
+STU1995,19,Female,5.2,87.7,59.3,7.1,77.2,3,5.7,Bachelor's,Yes,Yes,Public,59.0,Average,Pass
+STU1996,17,Female,18.4,85.9,52.3,8.5,74.6,0,3.8,Some College,No,Yes,Private,63.9,Average,Pass
+STU1997,19,Female,14.6,83.2,78.8,9.8,82.6,3,3.3,Bachelor's,Yes,Yes,Private,74.9,Good,Pass
+STU1998,21,Male,18.2,80.8,64.1,8.2,87.3,2,6.7,Bachelor's,Yes,No,Public,70.1,Good,Pass
+STU1999,16,Male,21.0,82.1,66.1,7.4,75.2,1,3.7,High School,Yes,No,Public,66.5,Average,Pass
+STU2000,20,Male,17.4,89.7,79.9,7.8,93.1,2,4.5,Some College,Yes,Yes,Public,82.6,Good,Pass
+STU2001,20,Male,8.8,89.4,61.0,7.4,73.3,2,3.7,Some College,Yes,Yes,Public,70.4,Good,Pass
+STU2002,22,Female,10.1,77.0,55.8,7.0,64.0,1,2.2,Master's,Yes,Yes,Private,68.0,Average,Pass
+STU2003,17,Female,13.5,66.3,60.7,9.5,75.6,3,2.8,Some College,Yes,No,Public,62.5,Average,Pass
+STU2004,16,Female,15.8,81.9,86.6,6.4,76.3,2,4.2,Master's,Yes,No,Public,74.2,Good,Pass
+STU2005,19,Male,11.3,82.4,66.3,8.4,83.4,2,5.2,Some College,Yes,Yes,Public,77.6,Good,Pass
+STU2006,19,Female,18.5,92.9,57.8,7.0,84.8,0,4.5,Bachelor's,Yes,No,Private,65.9,Average,Pass
+STU2007,18,Female,19.9,97.1,61.7,5.5,79.4,1,5.3,High School,Yes,No,Public,66.6,Average,Pass
+STU2008,21,Female,10.4,92.0,63.4,6.8,75.1,4,5.1,Master's,Yes,No,Private,70.4,Good,Pass
+STU2009,21,Female,10.0,88.5,63.2,6.6,81.0,1,2.4,Bachelor's,Yes,Yes,Private,69.6,Average,Pass
+STU2010,16,Male,18.2,90.3,55.1,7.8,84.7,2,4.7,Some College,Yes,Yes,Public,69.1,Average,Pass
+STU2011,21,Female,3.9,58.9,59.1,7.0,76.1,2,5.6,Some College,Yes,No,Public,50.4,Average,Pass
+STU2012,16,Female,22.5,96.7,87.6,6.2,90.0,3,2.1,Some College,Yes,Yes,Public,86.4,Excellent,Pass
+STU2013,18,Male,12.1,68.1,57.2,8.7,74.2,4,5.3,Some College,Yes,No,Public,61.0,Average,Pass
+STU2014,15,Female,1.0,66.4,51.4,8.0,59.7,4,5.8,Bachelor's,Yes,No,Private,59.6,Average,Pass
+STU2015,17,Female,9.0,96.4,56.8,8.7,70.5,0,4.3,PhD,Yes,Yes,Private,70.2,Good,Pass
+STU2016,22,Female,11.2,74.7,61.0,7.2,65.4,2,4.9,Bachelor's,Yes,Yes,Public,64.3,Average,Pass
+STU2017,18,Male,17.3,74.5,72.3,7.1,69.9,0,6.2,Bachelor's,Yes,Yes,Public,69.1,Average,Pass
+STU2018,20,Female,13.1,81.9,38.4,7.9,77.2,2,6.4,Some College,Yes,Yes,Public,62.4,Average,Pass
+STU2019,15,Male,2.8,74.0,60.2,6.4,70.5,4,4.8,Master's,Yes,No,Public,52.9,Average,Pass
+STU2020,20,Male,23.4,78.6,77.4,7.4,75.4,4,3.7,Master's,No,No,Private,75.8,Good,Pass
+STU2021,17,Male,17.7,100.0,65.7,7.0,91.1,3,1.8,Some College,Yes,Yes,Private,71.7,Good,Pass
+STU2022,20,Female,9.9,92.2,69.7,5.5,82.6,3,6.4,PhD,Yes,No,Private,68.9,Average,Pass
+STU2023,22,Male,12.3,87.2,77.4,7.3,80.1,2,5.3,Some College,Yes,Yes,Public,75.1,Good,Pass
+STU2024,19,Female,18.3,83.1,73.2,6.7,93.0,3,4.7,Master's,Yes,No,Public,71.7,Good,Pass
+STU2025,15,Female,6.3,60.6,58.2,6.4,40.6,2,2.8,PhD,Yes,Yes,Public,60.3,Average,Pass
+STU2026,18,Male,9.8,90.2,72.9,7.4,84.9,3,4.6,Bachelor's,Yes,No,Private,70.5,Good,Pass
+STU2027,15,Female,6.6,64.9,42.0,8.1,47.9,4,6.0,High School,Yes,No,Public,44.1,At Risk,Fail
+STU2028,18,Female,5.6,56.6,64.5,6.1,74.5,4,5.2,Bachelor's,No,Yes,Private,55.6,Average,Pass
+STU2029,15,Female,9.0,100.0,38.9,6.7,76.0,1,3.6,High School,Yes,No,Public,61.6,Average,Pass
+STU2030,20,Female,9.5,91.4,73.9,6.4,81.4,3,2.9,Master's,Yes,No,Public,69.4,Average,Pass
+STU2031,17,Female,15.9,93.8,65.6,6.4,99.8,3,4.0,Some College,Yes,Yes,Private,76.5,Good,Pass
+STU2032,16,Male,22.3,91.4,70.2,6.5,94.6,2,2.9,Bachelor's,No,No,Public,76.9,Good,Pass
+STU2033,15,Male,21.3,80.5,62.2,6.8,70.7,2,3.8,Master's,No,No,Public,67.9,Average,Pass
+STU2034,22,Female,17.6,91.1,77.7,7.9,85.7,2,4.0,High School,Yes,No,Public,77.7,Good,Pass
+STU2035,21,Male,8.2,73.1,73.7,7.4,71.3,1,6.6,Some College,No,Yes,Private,63.3,Average,Pass
+STU2036,21,Female,12.9,71.1,65.7,5.9,88.2,1,5.4,Bachelor's,No,No,Public,56.4,Average,Pass
+STU2037,15,Female,21.4,91.6,98.0,8.8,71.9,1,4.9,Some College,Yes,No,Private,88.7,Excellent,Pass
+STU2038,17,Female,3.6,87.7,62.4,8.1,76.0,0,4.8,High School,No,No,Public,53.2,Average,Pass
+STU2039,22,Female,15.4,82.7,62.0,6.2,79.1,2,5.6,High School,Yes,Yes,Public,62.2,Average,Pass
+STU2040,19,Female,24.4,80.9,67.8,8.6,65.4,1,1.1,Some College,Yes,Yes,Public,77.3,Good,Pass
+STU2041,16,Female,4.0,82.7,52.4,7.3,66.0,5,8.0,Bachelor's,Yes,No,Public,51.0,Average,Pass
+STU2042,16,Female,15.5,85.6,81.9,7.1,100.0,1,6.4,Bachelor's,Yes,Yes,Private,79.4,Good,Pass
+STU2043,17,Male,17.7,83.7,64.3,7.7,78.9,2,4.2,High School,Yes,Yes,Private,68.0,Average,Pass
+STU2044,22,Female,15.9,78.9,64.2,7.1,83.5,5,5.3,Some College,Yes,Yes,Private,80.8,Good,Pass
+STU2045,16,Female,7.0,74.0,56.5,7.6,77.9,2,4.8,Some College,No,No,Private,64.9,Average,Pass
+STU2046,22,Female,9.9,61.1,52.7,7.1,65.6,3,4.7,Some College,Yes,Yes,Public,55.6,Average,Pass
+STU2047,20,Male,14.1,72.1,68.1,6.6,71.5,2,3.8,Bachelor's,No,No,Public,64.3,Average,Pass
+STU2048,22,Female,26.2,87.5,77.8,4.9,70.2,1,3.6,Some College,Yes,No,Private,70.1,Good,Pass
+STU2049,21,Male,8.4,74.7,67.0,7.5,61.9,2,5.9,Bachelor's,Yes,No,Public,59.0,Average,Pass
+STU2050,17,Female,16.1,94.0,67.4,6.8,90.1,3,4.4,Master's,Yes,No,Private,76.5,Good,Pass
+STU2051,21,Female,14.9,85.2,64.4,7.7,67.0,2,8.2,Bachelor's,Yes,Yes,Public,63.8,Average,Pass
+STU2052,16,Male,10.3,91.4,50.9,7.6,79.8,2,4.5,Bachelor's,Yes,No,Public,56.9,Average,Pass
+STU2053,17,Female,8.2,89.2,54.0,6.7,80.5,1,1.9,High School,Yes,Yes,Public,62.9,Average,Pass
+STU2054,16,Female,27.9,100.0,80.1,8.8,100.0,3,4.4,High School,Yes,No,Public,82.9,Good,Pass
+STU2055,16,Female,12.0,64.3,51.6,7.1,58.4,2,3.7,High School,Yes,Yes,Public,56.8,Average,Pass
+STU2056,15,Other,23.4,93.7,92.9,7.6,100.0,3,2.1,Bachelor's,Yes,No,Public,90.1,Excellent,Pass
+STU2057,16,Male,14.3,87.0,61.9,7.0,80.4,3,4.5,Master's,No,No,Public,64.2,Average,Pass
+STU2058,15,Male,9.2,91.1,65.8,9.1,95.2,2,4.4,High School,Yes,Yes,Public,70.8,Good,Pass
+STU2059,18,Other,14.3,87.0,65.2,6.3,70.0,4,2.0,High School,Yes,No,Public,69.3,Average,Pass
+STU2060,15,Female,22.2,83.8,76.1,6.8,82.9,6,2.7,Some College,Yes,Yes,Public,85.9,Excellent,Pass
+STU2061,15,Other,7.3,86.0,59.8,5.6,73.6,4,2.2,Bachelor's,No,Yes,Public,61.0,Average,Pass
+STU2062,22,Female,20.4,100.0,76.2,8.2,94.6,7,3.8,Bachelor's,Yes,Yes,Private,86.6,Excellent,Pass
+STU2063,15,Male,9.8,84.2,48.4,6.3,82.6,2,6.3,Bachelor's,Yes,Yes,Public,60.0,Average,Pass
+STU2064,15,Female,16.5,90.4,72.5,6.8,91.7,3,1.4,Master's,Yes,No,Public,70.7,Good,Pass
+STU2065,15,Female,11.8,68.9,70.4,6.4,78.2,1,6.2,Some College,Yes,No,Public,69.0,Average,Pass
+STU2066,16,Male,15.8,73.6,66.2,7.2,70.1,3,5.6,Bachelor's,Yes,Yes,Public,67.9,Average,Pass
+STU2067,19,Female,10.5,66.4,47.7,5.4,58.6,2,4.2,Bachelor's,Yes,No,Public,57.4,Average,Pass
+STU2068,21,Other,11.7,86.9,82.5,4.6,82.3,1,0.9,Some College,Yes,No,Public,62.2,Average,Pass
+STU2069,20,Female,13.6,97.4,75.6,7.9,92.7,3,1.3,Master's,Yes,No,Public,76.1,Good,Pass
+STU2070,19,Male,14.9,69.0,78.7,4.7,72.7,1,3.4,High School,Yes,Yes,Public,62.3,Average,Pass
+STU2071,15,Male,10.5,75.3,77.3,8.0,67.0,4,6.6,Bachelor's,No,No,Public,64.7,Average,Pass
+STU2072,21,Female,17.0,73.5,54.8,8.7,74.6,2,5.0,Bachelor's,Yes,Yes,Public,64.7,Average,Pass
+STU2073,15,Male,21.9,71.9,49.4,6.9,70.6,4,2.9,Master's,Yes,No,Public,66.7,Average,Pass
+STU2074,20,Male,15.3,70.9,71.0,8.3,71.5,4,5.8,Bachelor's,Yes,No,Public,65.2,Average,Pass
+STU2075,18,Male,4.7,70.8,60.1,6.9,67.0,2,3.1,Some College,Yes,No,Public,51.1,Average,Pass
+STU2076,22,Female,17.9,77.1,65.3,9.0,83.2,2,4.7,Master's,Yes,Yes,Private,72.9,Good,Pass
+STU2077,17,Male,25.0,92.6,88.9,6.8,95.1,1,1.6,Master's,Yes,Yes,Public,83.4,Good,Pass
+STU2078,20,Male,32.2,100.0,100.0,4.9,99.5,5,0.5,Bachelor's,Yes,No,Public,85.2,Excellent,Pass
+STU2079,18,Female,9.2,69.2,72.3,6.9,72.4,5,5.3,Bachelor's,Yes,Yes,Public,65.4,Average,Pass
+STU2080,19,Female,27.6,91.3,74.8,9.4,100.0,1,5.4,Some College,Yes,Yes,Public,79.3,Good,Pass
+STU2081,22,Female,15.3,86.8,71.6,7.8,82.1,3,7.2,Bachelor's,Yes,No,Public,77.6,Good,Pass
+STU2082,20,Male,13.8,73.6,53.1,6.5,81.1,6,2.8,Master's,No,No,Private,68.3,Average,Pass
+STU2083,18,Female,8.9,71.4,76.9,7.6,84.4,3,2.9,Some College,Yes,Yes,Private,78.5,Good,Pass
+STU2084,18,Male,17.4,69.2,66.4,8.2,77.7,2,4.9,Bachelor's,Yes,Yes,Public,70.8,Good,Pass
+STU2085,20,Other,13.3,78.6,69.8,7.0,79.0,2,5.8,PhD,Yes,No,Public,69.9,Average,Pass
+STU2086,17,Female,14.1,67.0,60.3,10.0,74.9,4,1.4,Master's,Yes,Yes,Private,75.6,Good,Pass
+STU2087,16,Female,7.9,66.3,48.9,6.2,67.5,0,5.6,Master's,No,Yes,Public,42.8,At Risk,Fail
+STU2088,18,Male,6.8,81.2,41.5,7.9,53.0,4,4.9,Some College,Yes,Yes,Public,50.9,Average,Pass
+STU2089,15,Female,17.2,75.5,80.4,8.1,83.7,3,0.8,PhD,Yes,Yes,Private,81.0,Good,Pass
+STU2090,16,Male,16.3,76.4,77.2,6.2,72.3,3,2.5,High School,Yes,No,Public,73.6,Good,Pass
+STU2091,18,Male,9.9,93.0,54.5,6.5,70.9,5,3.9,Bachelor's,Yes,Yes,Public,61.5,Average,Pass
+STU2092,21,Male,7.1,84.3,71.3,8.3,87.4,2,4.3,Bachelor's,No,Yes,Public,68.8,Average,Pass
+STU2093,21,Female,20.9,84.8,78.5,7.4,79.3,4,4.9,Master's,Yes,Yes,Public,81.6,Good,Pass
+STU2094,17,Male,11.1,81.3,68.0,7.5,68.2,0,4.6,Master's,Yes,Yes,Public,69.6,Average,Pass
+STU2095,18,Male,4.2,78.9,44.6,5.1,76.7,4,6.2,Bachelor's,Yes,Yes,Public,50.5,Average,Pass
+STU2096,16,Female,15.5,100.0,66.5,8.1,80.8,3,3.1,Bachelor's,Yes,No,Public,80.7,Good,Pass
+STU2097,21,Male,23.6,90.2,75.2,7.7,78.4,4,1.8,Some College,Yes,No,Public,79.5,Good,Pass
+STU2098,16,Male,16.1,79.1,50.9,7.1,87.9,3,3.5,Bachelor's,Yes,Yes,Public,69.3,Average,Pass
+STU2099,21,Male,8.8,78.2,89.6,7.7,86.4,2,4.3,Bachelor's,Yes,Yes,Private,75.2,Good,Pass
+STU2100,21,Female,18.6,92.4,82.5,6.9,93.8,2,4.6,High School,Yes,Yes,Public,75.1,Good,Pass
+STU2101,20,Female,25.5,79.4,77.6,6.6,83.6,5,3.0,Bachelor's,Yes,Yes,Private,89.6,Excellent,Pass
+STU2102,17,Female,15.0,82.5,51.6,6.9,72.4,1,2.3,Master's,Yes,No,Public,61.3,Average,Pass
+STU2103,22,Female,16.3,78.8,55.0,6.7,73.1,2,4.1,Bachelor's,Yes,Yes,Public,66.9,Average,Pass
+STU2104,20,Female,21.7,94.0,71.4,9.7,82.0,0,4.4,Master's,Yes,No,Public,74.3,Good,Pass
+STU2105,20,Other,12.1,67.6,73.2,7.9,55.2,0,7.0,Some College,Yes,No,Public,63.2,Average,Pass
+STU2106,21,Female,22.5,90.1,66.7,6.1,87.2,4,2.6,Bachelor's,Yes,Yes,Public,70.6,Good,Pass
+STU2107,22,Male,1.0,56.6,60.0,9.2,56.9,4,4.5,High School,No,No,Private,47.9,At Risk,Fail
+STU2108,15,Female,18.2,75.3,53.1,6.4,70.2,3,6.0,Some College,Yes,Yes,Private,61.7,Average,Pass
+STU2109,22,Female,23.8,82.5,80.2,7.4,90.2,7,2.4,Bachelor's,Yes,Yes,Private,85.7,Excellent,Pass
+STU2110,21,Female,30.2,84.7,86.4,8.3,88.1,2,2.8,Some College,Yes,No,Public,83.6,Good,Pass
+STU2111,16,Female,18.0,100.0,78.3,5.1,97.6,3,4.7,High School,Yes,Yes,Public,77.2,Good,Pass
+STU2112,17,Male,4.1,86.1,56.6,6.8,72.9,4,2.5,Bachelor's,Yes,No,Public,64.3,Average,Pass
+STU2113,21,Male,8.0,70.2,67.4,6.2,66.1,2,8.2,Some College,Yes,No,Public,53.6,Average,Pass
+STU2114,16,Male,11.4,100.0,63.9,7.3,80.0,2,3.5,Some College,Yes,Yes,Private,67.9,Average,Pass
+STU2115,18,Female,17.7,74.5,77.4,7.5,58.5,1,5.4,Some College,No,No,Private,60.9,Average,Pass
+STU2116,20,Male,19.6,91.0,60.3,7.0,84.4,1,4.0,Bachelor's,Yes,Yes,Public,74.4,Good,Pass
+STU2117,20,Female,19.5,78.4,91.3,7.2,87.9,4,3.6,Some College,Yes,No,Private,78.7,Good,Pass
+STU2118,22,Male,11.0,76.0,64.8,8.3,77.1,4,4.1,Bachelor's,Yes,Yes,Private,69.2,Average,Pass
+STU2119,15,Male,18.3,73.2,73.8,7.5,69.1,1,5.1,Bachelor's,No,Yes,Public,76.5,Good,Pass
+STU2120,17,Female,7.6,74.7,56.9,6.9,64.6,1,4.6,High School,No,Yes,Private,55.5,Average,Pass
+STU2121,22,Female,14.7,85.3,65.9,7.4,73.6,2,3.0,Master's,Yes,No,Public,73.8,Good,Pass
+STU2122,19,Female,19.0,78.6,66.0,9.2,82.2,2,6.8,High School,Yes,Yes,Public,61.1,Average,Pass
+STU2123,16,Female,16.1,83.4,53.9,7.1,60.1,2,4.9,Some College,Yes,No,Public,55.6,Average,Pass
+STU2124,17,Male,18.0,74.5,72.6,6.5,66.7,3,3.4,High School,Yes,Yes,Public,72.0,Good,Pass
+STU2125,17,Male,12.2,82.0,62.1,4.9,79.5,3,2.2,Bachelor's,Yes,Yes,Public,61.4,Average,Pass
+STU2126,19,Male,2.3,85.3,48.9,5.4,70.6,4,7.1,Some College,Yes,Yes,Private,52.8,Average,Pass
+STU2127,17,Female,22.5,84.2,68.6,6.9,86.6,3,1.8,Master's,Yes,Yes,Public,79.3,Good,Pass
+STU2128,19,Male,9.8,74.2,48.6,7.0,81.7,1,7.3,Some College,No,No,Public,63.2,Average,Pass
+STU2129,18,Female,12.1,79.4,69.3,6.4,81.6,2,5.0,Bachelor's,No,Yes,Public,62.1,Average,Pass
+STU2130,19,Male,1.0,68.2,33.0,7.1,61.2,2,6.3,Some College,No,No,Public,35.9,At Risk,Fail
+STU2131,16,Female,9.3,84.8,59.5,6.3,76.0,0,5.3,High School,Yes,No,Private,55.6,Average,Pass
+STU2132,19,Female,7.6,77.0,64.5,6.0,72.2,4,7.6,Some College,Yes,Yes,Public,61.8,Average,Pass
+STU2133,22,Male,4.3,72.6,58.2,7.7,67.8,1,1.6,Bachelor's,Yes,No,Private,61.7,Average,Pass
+STU2134,16,Female,27.1,85.8,84.7,9.0,85.4,3,3.3,Some College,Yes,No,Private,80.1,Good,Pass
+STU2135,17,Female,8.5,82.2,65.8,5.8,77.0,3,4.0,PhD,Yes,No,Public,63.6,Average,Pass
+STU2136,20,Male,20.7,89.6,53.8,7.6,86.2,4,2.7,Bachelor's,No,Yes,Public,75.8,Good,Pass
+STU2137,19,Female,18.9,79.3,63.6,4.9,74.0,3,4.4,PhD,Yes,No,Public,68.2,Average,Pass
+STU2138,20,Male,18.6,80.6,70.4,5.4,81.8,6,3.8,Some College,Yes,No,Private,66.0,Average,Pass
+STU2139,19,Male,17.4,84.7,80.7,6.4,85.8,4,4.6,Master's,Yes,Yes,Private,78.6,Good,Pass
+STU2140,20,Male,15.5,76.5,82.1,8.4,79.2,2,4.2,Bachelor's,Yes,No,Public,81.5,Good,Pass
+STU2141,19,Male,26.4,89.4,71.1,6.5,100.0,6,0.7,Bachelor's,Yes,Yes,Public,84.1,Good,Pass
+STU2142,15,Male,8.5,64.7,38.3,5.7,47.9,4,6.8,PhD,Yes,No,Private,46.7,At Risk,Fail
+STU2143,21,Male,5.6,45.0,30.1,6.7,38.7,0,7.0,Bachelor's,Yes,No,Public,36.8,At Risk,Fail
+STU2144,18,Male,2.4,71.6,74.7,7.0,75.8,3,3.9,Master's,Yes,No,Private,60.4,Average,Pass
+STU2145,15,Male,11.5,71.9,75.8,6.2,69.7,4,6.9,Bachelor's,Yes,No,Private,62.4,Average,Pass
+STU2146,18,Female,20.9,96.5,76.6,9.5,83.9,0,5.5,High School,Yes,No,Public,70.2,Good,Pass
+STU2147,18,Female,13.4,81.5,72.5,6.9,68.1,3,5.0,Bachelor's,Yes,No,Public,73.2,Good,Pass
+STU2148,15,Male,19.8,73.2,75.1,7.2,65.4,4,5.8,Bachelor's,Yes,Yes,Public,75.8,Good,Pass
+STU2149,22,Female,19.0,89.3,88.2,6.8,76.4,1,3.3,Master's,Yes,Yes,Public,84.6,Good,Pass
+STU2150,16,Female,19.8,85.0,87.8,7.8,83.7,4,4.9,Master's,Yes,Yes,Private,84.7,Good,Pass
+STU2151,17,Female,20.4,79.3,72.3,8.6,75.4,5,6.3,High School,Yes,Yes,Private,77.3,Good,Pass
+STU2152,18,Male,18.1,90.0,72.8,9.2,88.0,5,4.5,High School,Yes,No,Private,75.1,Good,Pass
+STU2153,21,Female,16.3,79.9,76.2,6.3,88.6,0,3.1,High School,Yes,No,Public,72.8,Good,Pass
+STU2154,20,Male,15.4,72.8,67.9,8.3,75.5,6,4.6,Bachelor's,No,Yes,Public,71.7,Good,Pass
+STU2155,21,Male,10.6,78.9,71.5,7.9,70.7,2,4.4,High School,Yes,Yes,Private,74.6,Good,Pass
+STU2156,16,Male,13.2,72.7,63.8,8.2,81.1,5,5.3,Bachelor's,Yes,No,Public,67.2,Average,Pass
+STU2157,21,Female,18.0,81.5,76.8,7.0,77.9,0,4.1,Bachelor's,No,Yes,Public,69.0,Average,Pass
+STU2158,21,Male,22.0,96.0,97.3,7.2,92.2,4,2.1,Master's,Yes,No,Public,97.3,Excellent,Pass
+STU2159,18,Male,8.3,48.7,33.1,7.7,49.0,2,8.7,Some College,Yes,No,Public,42.8,At Risk,Fail
+STU2160,19,Female,1.0,75.0,48.6,7.9,64.7,0,3.9,Bachelor's,Yes,Yes,Private,49.4,At Risk,Fail
+STU2161,15,Male,1.0,77.0,56.9,8.7,60.4,4,3.9,High School,Yes,Yes,Public,48.5,At Risk,Fail
+STU2162,21,Female,15.8,85.7,66.8,7.3,73.2,6,2.6,Master's,Yes,Yes,Private,82.9,Good,Pass
+STU2163,22,Other,16.8,81.2,58.4,6.9,83.6,1,3.1,High School,Yes,Yes,Public,60.8,Average,Pass
+STU2164,18,Female,5.2,73.3,68.1,4.0,56.8,2,7.4,High School,Yes,Yes,Public,35.3,At Risk,Fail
+STU2165,19,Male,10.8,90.1,59.7,5.1,62.0,0,6.9,High School,Yes,Yes,Public,50.7,Average,Pass
+STU2166,18,Male,13.1,71.3,62.0,6.5,67.0,4,4.9,Master's,Yes,Yes,Private,66.4,Average,Pass
+STU2167,15,Female,22.9,93.5,100.0,6.3,92.9,5,2.7,High School,Yes,Yes,Public,85.9,Excellent,Pass
+STU2168,19,Male,20.0,84.0,80.7,8.4,80.8,4,2.6,Bachelor's,Yes,Yes,Public,82.4,Good,Pass
+STU2169,20,Female,12.8,91.5,60.8,5.5,72.6,3,2.8,Bachelor's,Yes,No,Public,65.3,Average,Pass
+STU2170,22,Male,16.4,92.1,50.3,6.5,86.6,2,7.7,Bachelor's,Yes,Yes,Private,62.3,Average,Pass
+STU2171,22,Male,2.4,63.8,52.3,6.3,63.3,4,7.2,High School,Yes,No,Private,53.7,Average,Pass
+STU2172,18,Female,3.1,59.0,31.8,8.1,57.2,4,6.4,High School,Yes,Yes,Public,41.6,At Risk,Fail
+STU2173,22,Female,12.2,77.4,71.9,6.4,59.3,1,3.1,Some College,Yes,Yes,Private,71.0,Good,Pass
+STU2174,19,Male,10.8,82.3,59.5,7.4,71.5,3,4.8,High School,Yes,Yes,Public,57.2,Average,Pass
+STU2175,20,Female,13.5,70.0,62.5,7.3,75.0,1,3.3,Bachelor's,Yes,No,Public,59.1,Average,Pass
+STU2176,19,Male,3.1,51.7,48.2,7.8,52.3,0,5.8,Some College,Yes,Yes,Public,44.7,At Risk,Fail
+STU2177,22,Male,16.0,91.9,65.2,7.9,73.5,0,5.3,Some College,Yes,Yes,Private,76.3,Good,Pass
+STU2178,20,Male,12.2,84.8,56.8,7.1,80.3,4,3.6,High School,Yes,Yes,Public,62.1,Average,Pass
+STU2179,15,Female,14.5,87.7,71.8,5.2,73.6,4,1.8,Bachelor's,Yes,No,Public,68.8,Average,Pass
+STU2180,15,Male,8.5,82.9,77.0,6.9,83.6,3,6.9,High School,Yes,Yes,Public,62.1,Average,Pass
+STU2181,18,Male,3.7,73.5,35.2,6.8,72.7,2,5.7,Bachelor's,Yes,Yes,Public,44.4,At Risk,Fail
+STU2182,19,Female,20.9,76.2,81.5,7.6,82.1,3,4.1,High School,No,No,Public,72.7,Good,Pass
+STU2183,20,Female,11.4,67.5,41.7,6.1,60.9,6,4.3,PhD,Yes,Yes,Private,56.0,Average,Pass
+STU2184,18,Female,20.2,87.2,71.5,8.5,82.5,2,1.4,Bachelor's,Yes,Yes,Public,72.6,Good,Pass
+STU2185,19,Female,16.6,62.7,54.8,7.1,80.0,3,4.1,High School,Yes,No,Public,55.9,Average,Pass
+STU2186,22,Male,16.9,66.9,65.1,5.8,52.9,2,5.0,High School,Yes,Yes,Public,50.5,Average,Pass
+STU2187,17,Female,8.8,75.4,51.7,6.5,77.5,3,5.5,Some College,Yes,Yes,Public,59.0,Average,Pass
+STU2188,18,Male,8.1,81.7,54.2,9.4,75.3,2,5.2,High School,Yes,Yes,Public,58.5,Average,Pass
+STU2189,19,Female,12.1,81.8,73.7,8.0,84.5,1,4.8,High School,No,Yes,Private,69.4,Average,Pass
+STU2190,18,Female,9.9,71.8,60.6,8.3,69.8,1,5.8,Master's,Yes,No,Public,56.2,Average,Pass
+STU2191,22,Female,17.3,79.4,67.8,6.2,86.2,7,5.4,Bachelor's,No,No,Private,73.2,Good,Pass
+STU2192,22,Male,19.7,90.7,81.6,6.5,99.2,2,3.9,High School,Yes,No,Public,80.8,Good,Pass
+STU2193,19,Male,18.7,76.4,44.4,6.3,63.3,1,6.0,Bachelor's,No,Yes,Private,53.8,Average,Pass
+STU2194,18,Female,25.3,76.4,64.0,7.5,86.6,3,4.2,Some College,Yes,No,Public,71.7,Good,Pass
+STU2195,19,Male,26.5,97.9,80.8,7.3,100.0,3,0.5,PhD,Yes,No,Private,88.3,Excellent,Pass
+STU2196,16,Female,34.5,95.3,94.2,6.9,100.0,3,2.2,High School,Yes,Yes,Private,95.4,Excellent,Pass
+STU2197,18,Female,5.9,66.9,65.4,6.4,53.4,2,4.0,Bachelor's,Yes,No,Public,62.1,Average,Pass
+STU2198,16,Female,1.3,55.9,66.7,6.0,54.5,1,5.4,Master's,Yes,No,Private,53.5,Average,Pass
+STU2199,16,Other,26.8,99.1,80.1,7.2,88.0,3,1.7,High School,Yes,No,Public,82.5,Good,Pass
+STU2200,15,Male,1.0,62.1,31.8,8.2,65.3,4,6.0,High School,Yes,Yes,Public,41.5,At Risk,Fail

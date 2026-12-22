@@ -1,0 +1,16 @@
+# Core Data & Numerical Computing
+numpy>=1.26.0,<2.1.0
+pandas>=2.2.0,<2.4.0
+scipy>=1.13.0,<1.16.0
+
+# Machine Learning & Model Persistence
+scikit-learn>=1.5.0,<1.7.0
+joblib>=1.4.0,<1.5.0
+
+# Data Visualization
+matplotlib>=3.9.0,<3.11.0
+seaborn>=0.13.0,<0.14.0
+plotly>=5.24.0,<6.0.0
+
+# Web Application Framework
+streamlit>=1.37.0,<1.45.0
